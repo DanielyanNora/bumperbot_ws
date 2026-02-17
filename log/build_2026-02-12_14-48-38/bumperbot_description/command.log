@@ -1,0 +1,4 @@
+Invoking command in '/root/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_description -- -j4 -l4
+Invoked command in '/root/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_description -- -j4 -l4
+Invoking command in '/root/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_description
+Invoked command in '/root/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_description

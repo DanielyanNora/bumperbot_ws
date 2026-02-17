@@ -1,0 +1,11 @@
+[0.019s] Invoking command in '/root/bumperbot_ws/build/bumperbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_controller -- -j4 -l4
+[0.171s] [35m[1mConsolidate compiler generated dependencies of target simple_controller[0m
+[0.208s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_controller.dir/src/simple_controller.cpp.o[0m
+[4.069s] [01m[K/root/bumperbot_ws/src/bumperbot_controller/src/simple_controller.cpp:[m[K In member function ‘[01m[Kvoid SimpleController::jointCallback(const JointState&)[m[K’:
+[4.069s] [01m[K/root/bumperbot_ws/src/bumperbot_controller/src/simple_controller.cpp:85:1:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[4.069s]    85 | [01;31m[K}[m[K
+[4.069s]       | [01;31m[K^[m[K
+[7.322s] gmake[2]: *** [CMakeFiles/simple_controller.dir/build.make:76: CMakeFiles/simple_controller.dir/src/simple_controller.cpp.o] Error 1
+[7.322s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_controller.dir/all] Error 2
+[7.322s] gmake: *** [Makefile:146: all] Error 2
+[7.324s] Invoked command in '/root/bumperbot_ws/build/bumperbot_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_controller -- -j4 -l4

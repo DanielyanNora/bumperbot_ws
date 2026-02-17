@@ -1,0 +1,6 @@
+Invoking command in '/root/bumperbot_ws/build/bumperbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_localization -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_localization
+Invoked command in '/root/bumperbot_ws/build/bumperbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_localization -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_localization
+Invoking command in '/root/bumperbot_ws/build/bumperbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_localization -- -j4 -l4
+Invoked command in '/root/bumperbot_ws/build/bumperbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_localization -- -j4 -l4
+Invoking command in '/root/bumperbot_ws/build/bumperbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_localization
+Invoked command in '/root/bumperbot_ws/build/bumperbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_localization

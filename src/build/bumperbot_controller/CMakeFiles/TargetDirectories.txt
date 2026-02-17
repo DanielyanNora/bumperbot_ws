@@ -1,0 +1,9 @@
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/uninstall.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/bumperbot_controller_uninstall.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/test.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/edit_cache.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/rebuild_cache.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/list_install_components.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/install.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/install/local.dir
+/root/bumperbot_ws/src/build/bumperbot_controller/CMakeFiles/install/strip.dir

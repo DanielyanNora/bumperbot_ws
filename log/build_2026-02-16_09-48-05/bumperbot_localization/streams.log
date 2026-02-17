@@ -1,0 +1,31 @@
+[0.082s] Invoking command in '/root/bumperbot_ws/build/bumperbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_localization -- -j4 -l4
+[0.190s] [ 50%] Built target kalman_filter
+[0.240s] [100%] Built target imu_republisher
+[0.257s] Invoked command in '/root/bumperbot_ws/build/bumperbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_localization -- -j4 -l4
+[0.257s] Invoking command in '/root/bumperbot_ws/build/bumperbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_localization
+[0.272s] -- Install configuration: ""
+[0.272s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/include/include
+[0.272s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/include/include/bumperbot_localization
+[0.272s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/include/include/bumperbot_localization/kalman_filter.hpp
+[0.272s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/lib/bumperbot_localization/kalman_filter
+[0.273s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/lib/bumperbot_localization/imu_republisher
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/launch
+[0.274s] -- Installing: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/launch/local_lacalization.launch.py
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/config
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/config/ekf.yaml
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/ament_index/resource_index/package_run_dependencies/bumperbot_localization
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/ament_index/resource_index/parent_prefix_path/bumperbot_localization
+[0.274s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/environment/ament_prefix_path.sh
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/environment/ament_prefix_path.dsv
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/environment/path.sh
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/environment/path.dsv
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/local_setup.bash
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/local_setup.sh
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/local_setup.zsh
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/local_setup.dsv
+[0.275s] -- Installing: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/package.dsv
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/ament_index/resource_index/packages/bumperbot_localization
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/cmake/bumperbot_localizationConfig.cmake
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/cmake/bumperbot_localizationConfig-version.cmake
+[0.275s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_localization/share/bumperbot_localization/package.xml
+[0.283s] Invoked command in '/root/bumperbot_ws/build/bumperbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_localization

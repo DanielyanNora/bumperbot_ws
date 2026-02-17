@@ -1,0 +1,5 @@
+[01m[K/root/bumperbot_ws/src/bumperbot_localization/src/kalman_filter.cpp:[m[K In member function ‘[01m[Kvoid KalmanFilter::odomCallback(const Odometry&)[m[K’:
+[01m[K/root/bumperbot_ws/src/bumperbot_localization/src/kalman_filter.cpp:47:44:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   47 |       [01;35m[Kkalman_odom_.twist.twist.angular.z - last_angular_z_[m[K;
+      |       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+

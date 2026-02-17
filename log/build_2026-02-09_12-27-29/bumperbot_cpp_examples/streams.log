@@ -1,0 +1,110 @@
+[0.044s] Invoking command in '/root/bumperbot_ws/build/bumperbot_cpp_examples': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_cpp_examples -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_cpp_examples
+[0.153s] -- The C compiler identification is GNU 11.4.0
+[0.274s] -- The CXX compiler identification is GNU 11.4.0
+[0.289s] -- Detecting C compiler ABI info
+[0.444s] -- Detecting C compiler ABI info - done
+[0.460s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.460s] -- Detecting C compile features
+[0.460s] -- Detecting C compile features - done
+[0.464s] -- Detecting CXX compiler ABI info
+[0.595s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.608s] -- Detecting CXX compile features
+[0.608s] -- Detecting CXX compile features - done
+[0.614s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.836s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.974s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.066s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.073s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.084s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.122s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.135s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.201s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.207s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.380s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.427s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.520s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.534s] -- Looking for pthread.h
+[1.649s] -- Looking for pthread.h - found
+[1.649s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.765s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.765s] -- Found Threads: TRUE  
+[1.862s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[1.908s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.927s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[2.039s] -- Found bumperbot_msgs: 0.0.0 (/root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake)
+[2.076s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.210s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.210s] -- Configured cppcheck include dirs: /root/bumperbot_ws/src/bumperbot_cpp_examples/include
+[2.211s] -- Configured cppcheck exclude dirs and/or files: 
+[2.212s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.212s] -- Configured cpplint exclude dirs and/or files: 
+[2.212s] -- Added test 'lint_cmake' to check CMake code style
+[2.214s] -- Added test 'uncrustify' to check C / C++ code style
+[2.215s] -- Configured uncrustify additional arguments: 
+[2.222s] -- Added test 'xmllint' to check XML markup files
+[2.222s] -- Configuring done
+[2.262s] -- Generating done
+[2.290s] -- Build files have been written to: /root/bumperbot_ws/build/bumperbot_cpp_examples
+[2.328s] Invoked command in '/root/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_cpp_examples -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_cpp_examples
+[2.328s] Invoking command in '/root/bumperbot_ws/build/bumperbot_cpp_examples': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[2.403s] [  7%] [32mBuilding CXX object CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o[0m
+[7.601s] [ 14%] [32m[1mLinking CXX executable simple_publisher[0m
+[7.859s] [ 14%] Built target simple_publisher
+[7.891s] [ 21%] [32mBuilding CXX object CMakeFiles/simple_turtlesim_kinematics.dir/src/simple_turtlesim_kinematics.cpp.o[0m
+[16.619s] [ 28%] [32m[1mLinking CXX executable simple_turtlesim_kinematics[0m
+[17.081s] [ 28%] Built target simple_turtlesim_kinematics
+[17.103s] [ 35%] [32mBuilding CXX object CMakeFiles/simple_tf_kinematics.dir/src/simple_tf_kinematics.cpp.o[0m
+[22.144s] [ 42%] [32m[1mLinking CXX executable simple_tf_kinematics[0m
+[22.401s] [ 42%] Built target simple_tf_kinematics
+[22.423s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_service_server.dir/src/simple_service_server.cpp.o[0m
+[25.820s] [ 57%] [32m[1mLinking CXX executable simple_service_server[0m
+[25.969s] [ 57%] Built target simple_service_server
+[25.990s] [ 64%] [32mBuilding CXX object CMakeFiles/simple_service_client.dir/src/simple_service_client.cpp.o[0m
+[29.493s] [ 71%] [32m[1mLinking CXX executable simple_service_client[0m
+[29.659s] [ 71%] Built target simple_service_client
+[29.680s] [ 78%] [32mBuilding CXX object CMakeFiles/simple_parameter.dir/src/simple_parameter.cpp.o[0m
+[32.593s] [ 85%] [32m[1mLinking CXX executable simple_parameter[0m
+[32.718s] [ 85%] Built target simple_parameter
+[32.739s] [ 92%] [32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o[0m
+[40.889s] [100%] [32m[1mLinking CXX executable simple_subscriber[0m
+[41.305s] [100%] Built target simple_subscriber
+[41.322s] Invoked command in '/root/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[41.322s] Invoking command in '/root/bumperbot_ws/build/bumperbot_cpp_examples': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_cpp_examples
+[41.345s] -- Install configuration: ""
+[41.345s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include
+[41.345s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples
+[41.345s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_turtlesim_kinematics.hpp
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_service_client.hpp
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_service_server.hpp
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_tf_kinematics.hpp
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_turtlesim_kinematics
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_turtlesim_kinematics" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_tf_kinematics
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_tf_kinematics" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_server
+[41.346s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_server" to ""
+[41.346s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_client
+[41.354s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_client" to ""
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_examples
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_examples
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.sh
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.dsv
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.sh
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.dsv
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.bash
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.sh
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.zsh
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.dsv
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/packages/bumperbot_cpp_examples
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig.cmake
+[41.354s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig-version.cmake
+[41.355s] -- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.xml
+[41.355s] Invoked command in '/root/bumperbot_ws/build/bumperbot_cpp_examples' returned '0': AMENT_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble LD_LIBRARY_PATH=/root/bumperbot_ws/install/bumperbot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_cpp_examples

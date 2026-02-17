@@ -1,0 +1,36 @@
+[0.020s] Invoking command in '/root/bumperbot_ws/build/bumperbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_controller -- -j4 -l4
+[0.112s] [35m[1mConsolidate compiler generated dependencies of target simple_controller[0m
+[0.178s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_controller.dir/src/simple_controller.cpp.o[0m
+[12.376s] [100%] [32m[1mLinking CXX executable simple_controller[0m
+[12.971s] [100%] Built target simple_controller
+[12.982s] Invoked command in '/root/bumperbot_ws/build/bumperbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_controller -- -j4 -l4
+[12.984s] Invoking command in '/root/bumperbot_ws/build/bumperbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_controller
+[12.990s] -- Install configuration: ""
+[12.991s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/include/include
+[12.991s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/include/include/bumperbot_controller
+[12.991s] -- Installing: /root/bumperbot_ws/install/bumperbot_controller/include/include/bumperbot_controller/simple_controller.hpp
+[12.991s] -- Installing: /root/bumperbot_ws/install/bumperbot_controller/lib/bumperbot_controller/simple_controller
+[12.997s] -- Set runtime path of "/root/bumperbot_ws/install/bumperbot_controller/lib/bumperbot_controller/simple_controller" to ""
+[12.997s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch/joystick_teleop.launch.py
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch/controller.launch.py
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/joy_teleop.yaml
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/bumperbot_controllers.yaml
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/joy_config.yaml
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/package_run_dependencies/bumperbot_controller
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/parent_prefix_path/bumperbot_controller
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.sh
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.dsv
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.sh
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.dsv
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.bash
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.sh
+[12.998s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.zsh
+[12.999s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.dsv
+[12.999s] -- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.dsv
+[12.999s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/packages/bumperbot_controller
+[12.999s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig.cmake
+[12.999s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig-version.cmake
+[12.999s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.xml
+[13.000s] Invoked command in '/root/bumperbot_ws/build/bumperbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_controller

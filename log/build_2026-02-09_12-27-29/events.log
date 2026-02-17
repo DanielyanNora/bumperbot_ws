@@ -1,0 +1,1045 @@
+[0.000000] (-) TimerEvent: {}
+[0.000194] (bumperbot_controller) JobQueued: {'identifier': 'bumperbot_controller', 'dependencies': OrderedDict()}
+[0.000271] (bumperbot_description) JobQueued: {'identifier': 'bumperbot_description', 'dependencies': OrderedDict()}
+[0.000310] (bumperbot_msgs) JobQueued: {'identifier': 'bumperbot_msgs', 'dependencies': OrderedDict()}
+[0.000332] (bumperbot_cpp_examples) JobQueued: {'identifier': 'bumperbot_cpp_examples', 'dependencies': OrderedDict([('bumperbot_msgs', '/root/bumperbot_ws/install/bumperbot_msgs')])}
+[0.000374] (bumperbot_msgs) JobStarted: {'identifier': 'bumperbot_msgs'}
+[0.007485] (bumperbot_controller) JobStarted: {'identifier': 'bumperbot_controller'}
+[0.012089] (bumperbot_description) JobStarted: {'identifier': 'bumperbot_description'}
+[0.016997] (bumperbot_msgs) JobProgress: {'identifier': 'bumperbot_msgs', 'progress': 'cmake'}
+[0.017378] (bumperbot_msgs) Command: {'cmd': ['/usr/bin/cmake', '/root/bumperbot_ws/src/bumperbot_msgs', '-DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_msgs'], 'cwd': '/root/bumperbot_ws/build/bumperbot_msgs', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[0.021370] (bumperbot_controller) JobProgress: {'identifier': 'bumperbot_controller', 'progress': 'cmake'}
+[0.021871] (bumperbot_controller) Command: {'cmd': ['/usr/bin/cmake', '/root/bumperbot_ws/src/bumperbot_controller', '-DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_controller'], 'cwd': '/root/bumperbot_ws/build/bumperbot_controller', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_controller'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[0.031105] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'cmake'}
+[0.057238] (bumperbot_description) Command: {'cmd': ['/usr/bin/cmake', '/root/bumperbot_ws/src/bumperbot_description', '-DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_description'], 'cwd': '/root/bumperbot_ws/build/bumperbot_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[0.099536] (-) TimerEvent: {}
+[0.135909] (bumperbot_controller) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.143674] (bumperbot_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.177666] (bumperbot_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199665] (-) TimerEvent: {}
+[0.205735] (bumperbot_controller) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.247571] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.284581] (bumperbot_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.284742] (bumperbot_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.298571] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299756] (-) TimerEvent: {}
+[0.312629] (bumperbot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.328573] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.375221] (bumperbot_controller) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.375380] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.375454] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.375563] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.409340] (-) TimerEvent: {}
+[0.456737] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.470933] (bumperbot_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.471429] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.473970] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.475549] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.509437] (-) TimerEvent: {}
+[0.516215] (bumperbot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.537563] (bumperbot_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.537714] (bumperbot_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.537786] (bumperbot_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.543545] (bumperbot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.564791] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.581557] (bumperbot_controller) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.581703] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.584094] (bumperbot_controller) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.588097] (bumperbot_controller) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.609509] (-) TimerEvent: {}
+[0.642874] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.652168] (bumperbot_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.652419] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.652901] (bumperbot_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.656283] (bumperbot_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.686267] (bumperbot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.686473] (bumperbot_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.686562] (bumperbot_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.686629] (bumperbot_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.686691] (bumperbot_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.711371] (-) TimerEvent: {}
+[0.812500] (-) TimerEvent: {}
+[0.855834] (bumperbot_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.922420] (-) TimerEvent: {}
+[0.934350] (bumperbot_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.934979] (bumperbot_controller) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.042707] (-) TimerEvent: {}
+[1.066551] (bumperbot_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[1.105249] (bumperbot_controller) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.111443] (bumperbot_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.129305] (bumperbot_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.142796] (-) TimerEvent: {}
+[1.144144] (bumperbot_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.174409] (bumperbot_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.180256] (bumperbot_controller) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.183270] (bumperbot_controller) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.202992] (bumperbot_controller) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.207057] (bumperbot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.224495] (bumperbot_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.240239] (bumperbot_description) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.240824] (bumperbot_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.240921] (bumperbot_description) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.242362] (bumperbot_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.243511] (-) TimerEvent: {}
+[1.243883] (bumperbot_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.248512] (bumperbot_description) StdoutLine: {'line': b'-- Generating done\n'}
+[1.248731] (bumperbot_description) StdoutLine: {'line': b'-- Build files have been written to: /root/bumperbot_ws/build/bumperbot_description\n'}
+[1.256603] (bumperbot_description) CommandEnded: {'returncode': 0}
+[1.256933] (bumperbot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.259734] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'build'}
+[1.259815] (bumperbot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/bumperbot_ws/build/bumperbot_description', '--', '-j4', '-l4'], 'cwd': '/root/bumperbot_ws/build/bumperbot_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[1.266246] (bumperbot_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.306417] (bumperbot_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.331172] (bumperbot_controller) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.331641] (bumperbot_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.340536] (bumperbot_controller) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.344510] (-) TimerEvent: {}
+[1.346552] (bumperbot_description) CommandEnded: {'returncode': 0}
+[1.349736] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'install'}
+[1.357927] (bumperbot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/bumperbot_ws/build/bumperbot_description'], 'cwd': '/root/bumperbot_ws/build/bumperbot_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[1.368663] (bumperbot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.368850] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes\n'}
+[1.369787] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/can.STL\n'}
+[1.370201] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_left_link.STL\n'}
+[1.371386] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_front_link.STL\n'}
+[1.374107] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_right_link.STL\n'}
+[1.375240] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/base_link.STL\n'}
+[1.400232] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/imu_link.STL\n'}
+[1.400562] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_rear_link.STL\n'}
+[1.402543] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf\n'}
+[1.402724] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot_ros2_control.xacro\n'}
+[1.403334] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot.urdf.xacro\n'}
+[1.403495] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot_gazebo.xacro\n'}
+[1.406507] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch\n'}
+[1.406727] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch/display.launch.py\n'}
+[1.406814] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch/gazebo.launch.py\n'}
+[1.406958] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/rviz\n'}
+[1.407030] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/rviz/display.rviz\n'}
+[1.407093] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description\n'}
+[1.407154] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description\n'}
+[1.407220] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh\n'}
+[1.407278] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv\n'}
+[1.407336] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh\n'}
+[1.407393] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv\n'}
+[1.411127] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash\n'}
+[1.411270] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh\n'}
+[1.411339] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh\n'}
+[1.411410] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv\n'}
+[1.411507] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv\n'}
+[1.411577] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description\n'}
+[1.411637] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake\n'}
+[1.412227] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake\n'}
+[1.413684] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml\n'}
+[1.422039] (bumperbot_description) CommandEnded: {'returncode': 0}
+[1.445048] (-) TimerEvent: {}
+[1.472081] (bumperbot_description) JobEnded: {'identifier': 'bumperbot_description', 'rc': 0}
+[1.472507] (bumperbot_controller) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.517574] (bumperbot_controller) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.545511] (-) TimerEvent: {}
+[1.639060] (bumperbot_controller) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.645603] (-) TimerEvent: {}
+[1.666933] (bumperbot_controller) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.746506] (-) TimerEvent: {}
+[1.791576] (bumperbot_controller) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.791735] (bumperbot_controller) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.847519] (-) TimerEvent: {}
+[1.896816] (bumperbot_controller) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.899770] (bumperbot_controller) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.933711] (bumperbot_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.947614] (-) TimerEvent: {}
+[1.965012] (bumperbot_controller) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[2.025758] (bumperbot_controller) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.047697] (-) TimerEvent: {}
+[2.147941] (-) TimerEvent: {}
+[2.148900] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.149329] (bumperbot_controller) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /root/bumperbot_ws/src/bumperbot_controller/include\n'}
+[2.149916] (bumperbot_controller) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.150924] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.152429] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.153677] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.155914] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.156379] (bumperbot_controller) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.157572] (bumperbot_controller) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.160594] (bumperbot_controller) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.176670] (bumperbot_controller) StdoutLine: {'line': b'-- Generating done\n'}
+[2.181512] (bumperbot_controller) StdoutLine: {'line': b'-- Build files have been written to: /root/bumperbot_ws/build/bumperbot_controller\n'}
+[2.191013] (bumperbot_controller) CommandEnded: {'returncode': 0}
+[2.194850] (bumperbot_controller) JobProgress: {'identifier': 'bumperbot_controller', 'progress': 'build'}
+[2.194883] (bumperbot_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/bumperbot_ws/build/bumperbot_controller', '--', '-j4', '-l4'], 'cwd': '/root/bumperbot_ws/build/bumperbot_controller', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_controller'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[2.248848] (-) TimerEvent: {}
+[2.266253] (bumperbot_controller) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/simple_controller.dir/src/simple_controller.cpp.o\x1b[0m\n'}
+[2.348940] (-) TimerEvent: {}
+[2.450599] (-) TimerEvent: {}
+[2.521226] (bumperbot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.550704] (-) TimerEvent: {}
+[2.650941] (-) TimerEvent: {}
+[2.716960] (bumperbot_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.741573] (bumperbot_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.744030] (bumperbot_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.751024] (-) TimerEvent: {}
+[2.771778] (bumperbot_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.774552] (bumperbot_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.774708] (bumperbot_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.774777] (bumperbot_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.795550] (bumperbot_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.851141] (-) TimerEvent: {}
+[2.868567] (bumperbot_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.883785] (bumperbot_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.931611] (bumperbot_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[2.943075] (bumperbot_msgs) StdoutLine: {'line': b'-- Build files have been written to: /root/bumperbot_ws/build/bumperbot_msgs\n'}
+[2.949283] (bumperbot_msgs) CommandEnded: {'returncode': 0}
+[2.949810] (bumperbot_msgs) JobProgress: {'identifier': 'bumperbot_msgs', 'progress': 'build'}
+[2.950146] (bumperbot_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/bumperbot_ws/build/bumperbot_msgs', '--', '-j4', '-l4'], 'cwd': '/root/bumperbot_ws/build/bumperbot_msgs', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[2.951240] (-) TimerEvent: {}
+[3.015886] (bumperbot_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.028488] (bumperbot_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.044336] (bumperbot_msgs) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_bumperbot_msgs\n'}
+[3.051339] (-) TimerEvent: {}
+[3.151733] (-) TimerEvent: {}
+[3.257506] (-) TimerEvent: {}
+[3.357759] (-) TimerEvent: {}
+[3.458002] (-) TimerEvent: {}
+[3.558241] (-) TimerEvent: {}
+[3.604552] (bumperbot_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[3.604706] (bumperbot_msgs) StdoutLine: {'line': b'creating bumperbot_msgs.egg-info\n'}
+[3.604777] (bumperbot_msgs) StdoutLine: {'line': b'writing bumperbot_msgs.egg-info/PKG-INFO\n'}
+[3.604841] (bumperbot_msgs) StdoutLine: {'line': b'writing dependency_links to bumperbot_msgs.egg-info/dependency_links.txt\n'}
+[3.604902] (bumperbot_msgs) StdoutLine: {'line': b'writing top-level names to bumperbot_msgs.egg-info/top_level.txt\n'}
+[3.604961] (bumperbot_msgs) StdoutLine: {'line': b"writing manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'\n"}
+[3.606075] (bumperbot_msgs) StdoutLine: {'line': b"reading manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'\n"}
+[3.606185] (bumperbot_msgs) StdoutLine: {'line': b"writing manifest file 'bumperbot_msgs.egg-info/SOURCES.txt'\n"}
+[3.653057] (bumperbot_msgs) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_bumperbot_msgs_egg\n'}
+[3.653480] (bumperbot_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/add_two_ints__functions.c.o\x1b[0m\n'}
+[3.658336] (-) TimerEvent: {}
+[3.660334] (bumperbot_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_c.dir/rosidl_generator_c/bumperbot_msgs/srv/detail/get_transform__functions.c.o\x1b[0m\n'}
+[3.758667] (-) TimerEvent: {}
+[3.784869] (bumperbot_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking C shared library libbumperbot_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[3.787877] (bumperbot_msgs) StdoutLine: {'line': b'[ 12%] Built target bumperbot_msgs__cpp\n'}
+[3.859365] (-) TimerEvent: {}
+[3.860613] (bumperbot_msgs) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.860795] (bumperbot_msgs) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.860882] (bumperbot_msgs) StdoutLine: {'line': b'[ 17%] Built target bumperbot_msgs__rosidl_generator_c\n'}
+[3.867585] (bumperbot_msgs) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.875887] (bumperbot_msgs) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.959452] (-) TimerEvent: {}
+[4.060502] (-) TimerEvent: {}
+[4.163511] (-) TimerEvent: {}
+[4.263945] (-) TimerEvent: {}
+[4.364453] (-) TimerEvent: {}
+[4.470508] (-) TimerEvent: {}
+[4.551876] (bumperbot_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bumperbot_msgs/srv/add_two_ints__type_support.cpp.o\x1b[0m\n'}
+[4.579135] (-) TimerEvent: {}
+[4.638478] (bumperbot_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bumperbot_msgs/srv/detail/dds_fastrtps/add_two_ints__type_support.cpp.o\x1b[0m\n'}
+[4.679325] (-) TimerEvent: {}
+[4.679571] (bumperbot_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bumperbot_msgs/srv/detail/add_two_ints__type_support.cpp.o\x1b[0m\n'}
+[4.779410] (-) TimerEvent: {}
+[4.882520] (-) TimerEvent: {}
+[4.985172] (-) TimerEvent: {}
+[4.988715] (bumperbot_msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bumperbot_msgs/srv/detail/add_two_ints__type_support_c.cpp.o\x1b[0m\n'}
+[5.086522] (-) TimerEvent: {}
+[5.184829] (bumperbot_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bumperbot_msgs/srv/get_transform__type_support.cpp.o\x1b[0m\n'}
+[5.187153] (-) TimerEvent: {}
+[5.287611] (-) TimerEvent: {}
+[5.338177] (bumperbot_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bumperbot_msgs/srv/detail/get_transform__type_support.cpp.o\x1b[0m\n'}
+[5.365262] (bumperbot_msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bumperbot_msgs/srv/detail/dds_fastrtps/get_transform__type_support.cpp.o\x1b[0m\n'}
+[5.438690] (-) TimerEvent: {}
+[5.539523] (-) TimerEvent: {}
+[5.639779] (-) TimerEvent: {}
+[5.712171] (bumperbot_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bumperbot_msgs/srv/detail/get_transform__type_support_c.cpp.o\x1b[0m\n'}
+[5.741528] (-) TimerEvent: {}
+[5.840337] (bumperbot_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.841613] (-) TimerEvent: {}
+[5.944522] (-) TimerEvent: {}
+[6.013964] (bumperbot_msgs) StdoutLine: {'line': b'[ 46%] Built target bumperbot_msgs__rosidl_typesupport_introspection_cpp\n'}
+[6.045295] (bumperbot_msgs) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.045460] (-) TimerEvent: {}
+[6.071700] (bumperbot_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.147568] (-) TimerEvent: {}
+[6.170659] (bumperbot_msgs) StdoutLine: {'line': b'[ 51%] Built target bumperbot_msgs__rosidl_typesupport_cpp\n'}
+[6.180528] (bumperbot_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.216625] (bumperbot_msgs) StdoutLine: {'line': b'[ 56%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.247662] (-) TimerEvent: {}
+[6.319076] (bumperbot_msgs) StdoutLine: {'line': b'[ 56%] Built target bumperbot_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[6.347752] (-) TimerEvent: {}
+[6.448015] (-) TimerEvent: {}
+[6.551079] (-) TimerEvent: {}
+[6.648564] (bumperbot_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.651169] (-) TimerEvent: {}
+[6.751429] (-) TimerEvent: {}
+[6.843910] (bumperbot_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bumperbot_msgs/srv/detail/get_transform__type_support.c.o\x1b[0m\n'}
+[6.844861] (bumperbot_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bumperbot_msgs/srv/detail/add_two_ints__type_support.c.o\x1b[0m\n'}
+[6.851543] (-) TimerEvent: {}
+[6.873638] (bumperbot_msgs) StdoutLine: {'line': b'[ 64%] Built target bumperbot_msgs__rosidl_typesupport_fastrtps_c\n'}
+[6.886127] (bumperbot_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bumperbot_msgs/srv/add_two_ints__type_support.cpp.o\x1b[0m\n'}
+[6.891553] (bumperbot_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bumperbot_msgs/srv/get_transform__type_support.cpp.o\x1b[0m\n'}
+[6.949831] (bumperbot_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking C shared library libbumperbot_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.952595] (-) TimerEvent: {}
+[6.965317] (bumperbot_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libbumperbot_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.024529] (bumperbot_msgs) StdoutLine: {'line': b'[ 74%] Built target bumperbot_msgs__rosidl_typesupport_introspection_c\n'}
+[7.052670] (-) TimerEvent: {}
+[7.055596] (bumperbot_msgs) StdoutLine: {'line': b'[ 74%] Built target bumperbot_msgs__rosidl_typesupport_c\n'}
+[7.096574] (bumperbot_msgs) StdoutLine: {'line': b'[ 74%] Built target bumperbot_msgs\n'}
+[7.100165] (bumperbot_msgs) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.152759] (-) TimerEvent: {}
+[7.253222] (-) TimerEvent: {}
+[7.353490] (-) TimerEvent: {}
+[7.453748] (-) TimerEvent: {}
+[7.555789] (-) TimerEvent: {}
+[7.656039] (-) TimerEvent: {}
+[7.756295] (-) TimerEvent: {}
+[7.856573] (-) TimerEvent: {}
+[7.877350] (bumperbot_msgs) StdoutLine: {'line': b'[ 76%] Built target bumperbot_msgs__py\n'}
+[7.898189] (bumperbot_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/bumperbot_msgs/srv/_add_two_ints_s.c.o\x1b[0m\n'}
+[7.909087] (bumperbot_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_generator_py.dir/rosidl_generator_py/bumperbot_msgs/srv/_get_transform_s.c.o\x1b[0m\n'}
+[7.958515] (-) TimerEvent: {}
+[8.058976] (-) TimerEvent: {}
+[8.092665] (bumperbot_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/bumperbot_msgs/libbumperbot_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[8.145545] (bumperbot_msgs) StdoutLine: {'line': b'[ 84%] Built target bumperbot_msgs__rosidl_generator_py\n'}
+[8.159140] (-) TimerEvent: {}
+[8.212609] (bumperbot_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[8.227522] (bumperbot_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[8.259236] (-) TimerEvent: {}
+[8.359494] (-) TimerEvent: {}
+[8.460527] (-) TimerEvent: {}
+[8.475350] (bumperbot_msgs) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[8.503676] (bumperbot_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[8.560625] (-) TimerEvent: {}
+[8.593927] (bumperbot_msgs) StdoutLine: {'line': b'[ 94%] Built target bumperbot_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[8.630858] (bumperbot_msgs) StdoutLine: {'line': b'[ 94%] Built target bumperbot_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[8.634431] (bumperbot_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/bumperbot_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[8.660720] (-) TimerEvent: {}
+[8.765200] (-) TimerEvent: {}
+[8.815008] (bumperbot_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[8.870481] (-) TimerEvent: {}
+[8.895536] (bumperbot_msgs) StdoutLine: {'line': b'[100%] Built target bumperbot_msgs__rosidl_typesupport_c__pyext\n'}
+[8.904297] (bumperbot_msgs) CommandEnded: {'returncode': 0}
+[8.905176] (bumperbot_msgs) JobProgress: {'identifier': 'bumperbot_msgs', 'progress': 'install'}
+[8.905495] (bumperbot_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/bumperbot_ws/build/bumperbot_msgs'], 'cwd': '/root/bumperbot_ws/build/bumperbot_msgs', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[8.915125] (bumperbot_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.915907] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/rosidl_interfaces/bumperbot_msgs\n'}
+[8.916403] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.916574] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg\n'}
+[8.917249] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[8.917404] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.917694] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.917837] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.h\n'}
+[8.917909] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__struct.h\n'}
+[8.918182] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.h\n'}
+[8.918469] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__functions.c\n'}
+[8.918745] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__functions.h\n'}
+[8.919106] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__functions.c\n'}
+[8.919189] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__struct.h\n'}
+[8.919305] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__functions.h\n'}
+[8.919371] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/get_transform.h\n'}
+[8.919432] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/add_two_ints.h\n'}
+[8.922160] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/library_path.sh\n'}
+[8.922253] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/library_path.dsv\n'}
+[8.922403] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_c.so\n'}
+[8.922497] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_c.so" to ""\n'}
+[8.922572] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.922636] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg\n'}
+[8.922698] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[8.922767] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.922826] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.922934] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h\n'}
+[8.923006] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_fastrtps_c.h\n'}
+[8.923075] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[8.923252] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[8.923383] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.923454] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg\n'}
+[8.923563] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[8.923643] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.923737] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.923816] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__traits.hpp\n'}
+[8.923901] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__traits.hpp\n'}
+[8.924000] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__struct.hpp\n'}
+[8.924106] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__builder.hpp\n'}
+[8.924223] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.hpp\n'}
+[8.924358] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.hpp\n'}
+[8.924500] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__struct.hpp\n'}
+[8.927754] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__builder.hpp\n'}
+[8.928095] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/add_two_ints.hpp\n'}
+[8.928433] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/get_transform.hpp\n'}
+[8.928580] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.928856] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg\n'}
+[8.929444] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[8.929553] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.929626] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.929705] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.929879] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.930140] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/dds_fastrtps\n'}
+[8.930216] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[8.930522] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[8.930596] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.930662] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg\n'}
+[8.930723] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[8.930789] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.930848] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.930909] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_introspection_c.h\n'}
+[8.930977] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.c\n'}
+[8.931044] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.c\n'}
+[8.931857] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h\n'}
+[8.931971] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_c.so\n'}
+[8.940327] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[8.940489] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_c.so\n'}
+[8.940568] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_c.so" to ""\n'}
+[8.940632] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs\n'}
+[8.940697] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv\n'}
+[8.940757] (bumperbot_msgs) StdoutLine: {'line': b'-- Up-to-date: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail\n'}
+[8.940814] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.940873] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__type_support.cpp\n'}
+[8.940936] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/get_transform__type_support.cpp\n'}
+[8.940995] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/include/bumperbot_msgs/bumperbot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.941052] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[8.941110] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[8.941167] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_cpp.so\n'}
+[8.941223] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[8.941279] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/pythonpath.sh\n'}
+[8.941382] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/pythonpath.dsv\n'}
+[8.941512] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs-0.0.0-py3.10.egg-info\n'}
+[8.941695] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[8.941850] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[8.941994] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[8.945606] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[8.945760] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs\n'}
+[8.945839] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[8.945909] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[8.946330] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.946431] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.946508] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.946584] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/libbumperbot_msgs__rosidl_generator_py.so\n'}
+[8.946646] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/__init__.py\n'}
+[8.946708] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/_bumperbot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[8.946812] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv\n'}
+[8.946906] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_get_transform.py\n'}
+[8.946966] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_get_transform_s.c\n'}
+[8.947023] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_add_two_ints_s.c\n'}
+[8.947081] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_add_two_ints.py\n'}
+[8.947142] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/__init__.py\n'}
+[8.970785] (-) TimerEvent: {}
+[9.009511] (bumperbot_msgs) StdoutLine: {'line': b"Listing '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs'...\n"}
+[9.009678] (bumperbot_msgs) StdoutLine: {'line': b"Compiling '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/__init__.py'...\n"}
+[9.009749] (bumperbot_msgs) StdoutLine: {'line': b"Listing '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv'...\n"}
+[9.009823] (bumperbot_msgs) StdoutLine: {'line': b"Compiling '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/__init__.py'...\n"}
+[9.009884] (bumperbot_msgs) StdoutLine: {'line': b"Compiling '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_add_two_ints.py'...\n"}
+[9.009944] (bumperbot_msgs) StdoutLine: {'line': b"Compiling '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/srv/_get_transform.py'...\n"}
+[9.015501] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.015654] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.015731] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.015794] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.015856] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.015968] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages/bumperbot_msgs/bumperbot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[9.016070] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_py.so\n'}
+[9.016502] (bumperbot_msgs) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_msgs/lib/libbumperbot_msgs__rosidl_generator_py.so" to ""\n'}
+[9.016637] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts.idl\n'}
+[9.016856] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform.idl\n'}
+[9.017054] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts.srv\n'}
+[9.017246] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts_Request.msg\n'}
+[9.017450] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/AddTwoInts_Response.msg\n'}
+[9.017663] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform.srv\n'}
+[9.017858] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform_Request.msg\n'}
+[9.018055] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/srv/GetTransform_Response.msg\n'}
+[9.022500] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/package_run_dependencies/bumperbot_msgs\n'}
+[9.022645] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/parent_prefix_path/bumperbot_msgs\n'}
+[9.022727] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/ament_prefix_path.sh\n'}
+[9.022802] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/ament_prefix_path.dsv\n'}
+[9.022864] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/path.sh\n'}
+[9.022923] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/environment/path.dsv\n'}
+[9.022985] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.bash\n'}
+[9.023043] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.sh\n'}
+[9.023100] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.zsh\n'}
+[9.023165] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/local_setup.dsv\n'}
+[9.023224] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/package.dsv\n'}
+[9.023279] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/ament_index/resource_index/packages/bumperbot_msgs\n'}
+[9.023338] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cExport.cmake\n'}
+[9.023397] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.023453] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.023522] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.023581] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_cppExport.cmake\n'}
+[9.023638] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.023698] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.023759] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.023875] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.023983] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cExport.cmake\n'}
+[9.024048] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.024111] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.024185] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.024271] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[9.024333] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.024395] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_pyExport.cmake\n'}
+[9.027615] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/export_bumperbot_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.027688] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.027749] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[9.027807] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.027880] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.027938] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.027995] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.028051] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.028107] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgsConfig.cmake\n'}
+[9.028166] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake/bumperbot_msgsConfig-version.cmake\n'}
+[9.028222] (bumperbot_msgs) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/package.xml\n'}
+[9.050175] (bumperbot_msgs) CommandEnded: {'returncode': 0}
+[9.071429] (-) TimerEvent: {}
+[9.087264] (bumperbot_msgs) JobEnded: {'identifier': 'bumperbot_msgs', 'rc': 0}
+[9.088034] (bumperbot_cpp_examples) JobStarted: {'identifier': 'bumperbot_cpp_examples'}
+[9.130664] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'cmake'}
+[9.130771] (bumperbot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '/root/bumperbot_ws/src/bumperbot_cpp_examples', '-DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_cpp_examples'], 'cwd': '/root/bumperbot_ws/build/bumperbot_cpp_examples', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/root/bumperbot_ws/install/bumperbot_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_cpp_examples'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[9.174513] (-) TimerEvent: {}
+[9.241032] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[9.276524] (-) TimerEvent: {}
+[9.361604] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[9.376524] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[9.376692] (-) TimerEvent: {}
+[9.476915] (-) TimerEvent: {}
+[9.532228] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[9.547544] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[9.547729] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[9.548340] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[9.551902] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[9.577005] (-) TimerEvent: {}
+[9.678514] (-) TimerEvent: {}
+[9.682566] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[9.692649] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[9.695763] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[9.695961] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[9.701517] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[9.778602] (-) TimerEvent: {}
+[9.878854] (-) TimerEvent: {}
+[9.923511] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[9.978941] (-) TimerEvent: {}
+[10.061503] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[10.079034] (-) TimerEvent: {}
+[10.153756] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[10.160791] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[10.172059] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[10.179132] (-) TimerEvent: {}
+[10.209998] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[10.222746] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[10.279227] (-) TimerEvent: {}
+[10.288317] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[10.294567] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[10.379351] (-) TimerEvent: {}
+[10.467618] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[10.479450] (-) TimerEvent: {}
+[10.514643] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[10.580525] (-) TimerEvent: {}
+[10.607674] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.622297] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[10.688664] (-) TimerEvent: {}
+[10.736515] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[10.736678] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.788759] (-) TimerEvent: {}
+[10.852590] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[10.852748] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[10.891177] (-) TimerEvent: {}
+[10.950366] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[10.991305] (-) TimerEvent: {}
+[10.996228] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[11.015500] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[11.091409] (-) TimerEvent: {}
+[11.127442] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found bumperbot_msgs: 0.0.0 (/root/bumperbot_ws/install/bumperbot_msgs/share/bumperbot_msgs/cmake)\n'}
+[11.163580] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[11.191503] (-) TimerEvent: {}
+[11.294733] (-) TimerEvent: {}
+[11.298318] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[11.298507] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /root/bumperbot_ws/src/bumperbot_cpp_examples/include\n'}
+[11.298586] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[11.299607] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[11.299728] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[11.300468] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[11.302340] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[11.302801] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[11.309577] (bumperbot_cpp_examples) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[11.309730] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.349874] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Generating done\n'}
+[11.377592] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Build files have been written to: /root/bumperbot_ws/build/bumperbot_cpp_examples\n'}
+[11.395089] (-) TimerEvent: {}
+[11.415862] (bumperbot_cpp_examples) CommandEnded: {'returncode': 0}
+[11.416218] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'build'}
+[11.416247] (bumperbot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/bumperbot_ws/build/bumperbot_cpp_examples', '--', '-j4', '-l4'], 'cwd': '/root/bumperbot_ws/build/bumperbot_cpp_examples', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/root/bumperbot_ws/install/bumperbot_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_cpp_examples'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[11.490452] (bumperbot_cpp_examples) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o\x1b[0m\n'}
+[11.495203] (-) TimerEvent: {}
+[11.595523] (-) TimerEvent: {}
+[11.695929] (-) TimerEvent: {}
+[11.796372] (-) TimerEvent: {}
+[11.896724] (-) TimerEvent: {}
+[11.998524] (-) TimerEvent: {}
+[12.098806] (-) TimerEvent: {}
+[12.199154] (-) TimerEvent: {}
+[12.300757] (-) TimerEvent: {}
+[12.401687] (-) TimerEvent: {}
+[12.502057] (-) TimerEvent: {}
+[12.604529] (-) TimerEvent: {}
+[12.710518] (-) TimerEvent: {}
+[12.810785] (-) TimerEvent: {}
+[12.911053] (-) TimerEvent: {}
+[13.011312] (-) TimerEvent: {}
+[13.111576] (-) TimerEvent: {}
+[13.211920] (-) TimerEvent: {}
+[13.312522] (-) TimerEvent: {}
+[13.413593] (-) TimerEvent: {}
+[13.513918] (-) TimerEvent: {}
+[13.614186] (-) TimerEvent: {}
+[13.715179] (-) TimerEvent: {}
+[13.815444] (-) TimerEvent: {}
+[13.916682] (-) TimerEvent: {}
+[14.017052] (-) TimerEvent: {}
+[14.118502] (-) TimerEvent: {}
+[14.218796] (-) TimerEvent: {}
+[14.319129] (-) TimerEvent: {}
+[14.419526] (-) TimerEvent: {}
+[14.520767] (-) TimerEvent: {}
+[14.621036] (-) TimerEvent: {}
+[14.722634] (-) TimerEvent: {}
+[14.823727] (-) TimerEvent: {}
+[14.925525] (-) TimerEvent: {}
+[15.025875] (-) TimerEvent: {}
+[15.126455] (-) TimerEvent: {}
+[15.226969] (-) TimerEvent: {}
+[15.327680] (-) TimerEvent: {}
+[15.428261] (-) TimerEvent: {}
+[15.529691] (-) TimerEvent: {}
+[15.631515] (-) TimerEvent: {}
+[15.731812] (-) TimerEvent: {}
+[15.832353] (-) TimerEvent: {}
+[15.932705] (-) TimerEvent: {}
+[16.033202] (-) TimerEvent: {}
+[16.134647] (-) TimerEvent: {}
+[16.235046] (-) TimerEvent: {}
+[16.335606] (-) TimerEvent: {}
+[16.436024] (-) TimerEvent: {}
+[16.536293] (-) TimerEvent: {}
+[16.636793] (-) TimerEvent: {}
+[16.689014] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 14%] \x1b[32m\x1b[1mLinking CXX executable simple_publisher\x1b[0m\n'}
+[16.739519] (-) TimerEvent: {}
+[16.839786] (-) TimerEvent: {}
+[16.941679] (-) TimerEvent: {}
+[16.946923] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 14%] Built target simple_publisher\n'}
+[16.979169] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/simple_turtlesim_kinematics.dir/src/simple_turtlesim_kinematics.cpp.o\x1b[0m\n'}
+[17.041769] (-) TimerEvent: {}
+[17.142018] (-) TimerEvent: {}
+[17.243883] (-) TimerEvent: {}
+[17.345125] (-) TimerEvent: {}
+[17.445375] (-) TimerEvent: {}
+[17.545873] (-) TimerEvent: {}
+[17.646146] (-) TimerEvent: {}
+[17.747621] (-) TimerEvent: {}
+[17.850520] (-) TimerEvent: {}
+[17.950802] (-) TimerEvent: {}
+[18.051084] (-) TimerEvent: {}
+[18.151421] (-) TimerEvent: {}
+[18.251684] (-) TimerEvent: {}
+[18.352048] (-) TimerEvent: {}
+[18.452390] (-) TimerEvent: {}
+[18.552677] (-) TimerEvent: {}
+[18.653124] (-) TimerEvent: {}
+[18.753371] (-) TimerEvent: {}
+[18.853640] (-) TimerEvent: {}
+[18.954072] (-) TimerEvent: {}
+[19.054351] (-) TimerEvent: {}
+[19.154638] (-) TimerEvent: {}
+[19.255107] (-) TimerEvent: {}
+[19.356100] (-) TimerEvent: {}
+[19.463428] (-) TimerEvent: {}
+[19.564827] (-) TimerEvent: {}
+[19.665099] (-) TimerEvent: {}
+[19.703631] (bumperbot_controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable simple_controller\x1b[0m\n'}
+[19.765312] (-) TimerEvent: {}
+[19.869522] (-) TimerEvent: {}
+[19.969801] (-) TimerEvent: {}
+[20.070219] (-) TimerEvent: {}
+[20.170622] (-) TimerEvent: {}
+[20.270895] (-) TimerEvent: {}
+[20.372223] (-) TimerEvent: {}
+[20.456121] (bumperbot_controller) StdoutLine: {'line': b'[100%] Built target simple_controller\n'}
+[20.467644] (bumperbot_controller) CommandEnded: {'returncode': 0}
+[20.468223] (bumperbot_controller) JobProgress: {'identifier': 'bumperbot_controller', 'progress': 'install'}
+[20.468582] (bumperbot_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/bumperbot_ws/build/bumperbot_controller'], 'cwd': '/root/bumperbot_ws/build/bumperbot_controller', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_controller'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[20.472364] (-) TimerEvent: {}
+[20.476897] (bumperbot_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.477103] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/include/include\n'}
+[20.477210] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/include/include/bumperbot_controller\n'}
+[20.477281] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/include/include/bumperbot_controller/simple_controller.hpp\n'}
+[20.477399] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/lib/bumperbot_controller/simple_controller\n'}
+[20.484051] (bumperbot_controller) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_controller/lib/bumperbot_controller/simple_controller" to ""\n'}
+[20.484206] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch\n'}
+[20.484313] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch/joystick_teleop.launch.py\n'}
+[20.484661] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/launch/controller.launch.py\n'}
+[20.484921] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config\n'}
+[20.485059] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/joy_teleop.yaml\n'}
+[20.485689] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/bumperbot_controllers.yaml\n'}
+[20.486022] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/config/joy_config.yaml\n'}
+[20.486457] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/package_run_dependencies/bumperbot_controller\n'}
+[20.486791] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/parent_prefix_path/bumperbot_controller\n'}
+[20.487088] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.sh\n'}
+[20.487219] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.dsv\n'}
+[20.487767] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.sh\n'}
+[20.487929] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/environment/path.dsv\n'}
+[20.488150] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.bash\n'}
+[20.488334] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.sh\n'}
+[20.488525] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.zsh\n'}
+[20.488697] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/local_setup.dsv\n'}
+[20.489070] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.dsv\n'}
+[20.489312] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/ament_index/resource_index/packages/bumperbot_controller\n'}
+[20.489542] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig.cmake\n'}
+[20.489977] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig-version.cmake\n'}
+[20.490313] (bumperbot_controller) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_controller/share/bumperbot_controller/package.xml\n'}
+[20.493661] (bumperbot_controller) CommandEnded: {'returncode': 0}
+[20.535225] (bumperbot_controller) JobEnded: {'identifier': 'bumperbot_controller', 'rc': 0}
+[20.572456] (-) TimerEvent: {}
+[20.672909] (-) TimerEvent: {}
+[20.773158] (-) TimerEvent: {}
+[20.873761] (-) TimerEvent: {}
+[20.974009] (-) TimerEvent: {}
+[21.074277] (-) TimerEvent: {}
+[21.174556] (-) TimerEvent: {}
+[21.274974] (-) TimerEvent: {}
+[21.375290] (-) TimerEvent: {}
+[21.475832] (-) TimerEvent: {}
+[21.576182] (-) TimerEvent: {}
+[21.677757] (-) TimerEvent: {}
+[21.778008] (-) TimerEvent: {}
+[21.878330] (-) TimerEvent: {}
+[21.979190] (-) TimerEvent: {}
+[22.079511] (-) TimerEvent: {}
+[22.179973] (-) TimerEvent: {}
+[22.280391] (-) TimerEvent: {}
+[22.381070] (-) TimerEvent: {}
+[22.481359] (-) TimerEvent: {}
+[22.581671] (-) TimerEvent: {}
+[22.681923] (-) TimerEvent: {}
+[22.782402] (-) TimerEvent: {}
+[22.883260] (-) TimerEvent: {}
+[22.983590] (-) TimerEvent: {}
+[23.083842] (-) TimerEvent: {}
+[23.184172] (-) TimerEvent: {}
+[23.284423] (-) TimerEvent: {}
+[23.384772] (-) TimerEvent: {}
+[23.485040] (-) TimerEvent: {}
+[23.585372] (-) TimerEvent: {}
+[23.685642] (-) TimerEvent: {}
+[23.785981] (-) TimerEvent: {}
+[23.886315] (-) TimerEvent: {}
+[23.986641] (-) TimerEvent: {}
+[24.090002] (-) TimerEvent: {}
+[24.190334] (-) TimerEvent: {}
+[24.291299] (-) TimerEvent: {}
+[24.391515] (-) TimerEvent: {}
+[24.491779] (-) TimerEvent: {}
+[24.592591] (-) TimerEvent: {}
+[24.694374] (-) TimerEvent: {}
+[24.794694] (-) TimerEvent: {}
+[24.894946] (-) TimerEvent: {}
+[24.995289] (-) TimerEvent: {}
+[25.095745] (-) TimerEvent: {}
+[25.196077] (-) TimerEvent: {}
+[25.296366] (-) TimerEvent: {}
+[25.396713] (-) TimerEvent: {}
+[25.496977] (-) TimerEvent: {}
+[25.597302] (-) TimerEvent: {}
+[25.697545] (-) TimerEvent: {}
+[25.707088] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 28%] \x1b[32m\x1b[1mLinking CXX executable simple_turtlesim_kinematics\x1b[0m\n'}
+[25.798240] (-) TimerEvent: {}
+[25.898494] (-) TimerEvent: {}
+[25.998751] (-) TimerEvent: {}
+[26.099957] (-) TimerEvent: {}
+[26.169246] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 28%] Built target simple_turtlesim_kinematics\n'}
+[26.191461] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/simple_tf_kinematics.dir/src/simple_tf_kinematics.cpp.o\x1b[0m\n'}
+[26.200057] (-) TimerEvent: {}
+[26.300309] (-) TimerEvent: {}
+[26.400636] (-) TimerEvent: {}
+[26.500884] (-) TimerEvent: {}
+[26.606279] (-) TimerEvent: {}
+[26.708197] (-) TimerEvent: {}
+[26.833421] (-) TimerEvent: {}
+[26.934398] (-) TimerEvent: {}
+[27.035851] (-) TimerEvent: {}
+[27.137027] (-) TimerEvent: {}
+[27.237365] (-) TimerEvent: {}
+[27.337700] (-) TimerEvent: {}
+[27.439089] (-) TimerEvent: {}
+[27.539400] (-) TimerEvent: {}
+[27.641788] (-) TimerEvent: {}
+[27.742030] (-) TimerEvent: {}
+[27.842588] (-) TimerEvent: {}
+[27.942974] (-) TimerEvent: {}
+[28.043347] (-) TimerEvent: {}
+[28.143702] (-) TimerEvent: {}
+[28.244077] (-) TimerEvent: {}
+[28.344550] (-) TimerEvent: {}
+[28.444906] (-) TimerEvent: {}
+[28.545159] (-) TimerEvent: {}
+[28.645492] (-) TimerEvent: {}
+[28.745820] (-) TimerEvent: {}
+[28.846198] (-) TimerEvent: {}
+[28.946547] (-) TimerEvent: {}
+[29.046905] (-) TimerEvent: {}
+[29.147261] (-) TimerEvent: {}
+[29.247612] (-) TimerEvent: {}
+[29.347970] (-) TimerEvent: {}
+[29.448356] (-) TimerEvent: {}
+[29.548616] (-) TimerEvent: {}
+[29.648888] (-) TimerEvent: {}
+[29.749152] (-) TimerEvent: {}
+[29.849419] (-) TimerEvent: {}
+[29.949666] (-) TimerEvent: {}
+[30.049930] (-) TimerEvent: {}
+[30.150191] (-) TimerEvent: {}
+[30.250454] (-) TimerEvent: {}
+[30.350692] (-) TimerEvent: {}
+[30.450959] (-) TimerEvent: {}
+[30.551220] (-) TimerEvent: {}
+[30.651487] (-) TimerEvent: {}
+[30.751716] (-) TimerEvent: {}
+[30.851978] (-) TimerEvent: {}
+[30.952243] (-) TimerEvent: {}
+[31.052497] (-) TimerEvent: {}
+[31.152738] (-) TimerEvent: {}
+[31.231863] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX executable simple_tf_kinematics\x1b[0m\n'}
+[31.252859] (-) TimerEvent: {}
+[31.353127] (-) TimerEvent: {}
+[31.453400] (-) TimerEvent: {}
+[31.489229] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 42%] Built target simple_tf_kinematics\n'}
+[31.510580] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/simple_service_server.dir/src/simple_service_server.cpp.o\x1b[0m\n'}
+[31.553501] (-) TimerEvent: {}
+[31.653777] (-) TimerEvent: {}
+[31.754059] (-) TimerEvent: {}
+[31.854331] (-) TimerEvent: {}
+[31.954578] (-) TimerEvent: {}
+[32.054930] (-) TimerEvent: {}
+[32.155220] (-) TimerEvent: {}
+[32.255495] (-) TimerEvent: {}
+[32.355729] (-) TimerEvent: {}
+[32.455996] (-) TimerEvent: {}
+[32.556264] (-) TimerEvent: {}
+[32.656532] (-) TimerEvent: {}
+[32.757529] (-) TimerEvent: {}
+[32.857818] (-) TimerEvent: {}
+[32.958091] (-) TimerEvent: {}
+[33.058358] (-) TimerEvent: {}
+[33.158603] (-) TimerEvent: {}
+[33.258867] (-) TimerEvent: {}
+[33.359137] (-) TimerEvent: {}
+[33.459411] (-) TimerEvent: {}
+[33.559666] (-) TimerEvent: {}
+[33.659932] (-) TimerEvent: {}
+[33.760193] (-) TimerEvent: {}
+[33.860502] (-) TimerEvent: {}
+[33.960775] (-) TimerEvent: {}
+[34.061055] (-) TimerEvent: {}
+[34.161332] (-) TimerEvent: {}
+[34.261609] (-) TimerEvent: {}
+[34.361883] (-) TimerEvent: {}
+[34.462164] (-) TimerEvent: {}
+[34.562437] (-) TimerEvent: {}
+[34.662737] (-) TimerEvent: {}
+[34.763005] (-) TimerEvent: {}
+[34.863248] (-) TimerEvent: {}
+[34.908340] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable simple_service_server\x1b[0m\n'}
+[34.963343] (-) TimerEvent: {}
+[35.057348] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 57%] Built target simple_service_server\n'}
+[35.063482] (-) TimerEvent: {}
+[35.078202] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/simple_service_client.dir/src/simple_service_client.cpp.o\x1b[0m\n'}
+[35.163513] (-) TimerEvent: {}
+[35.263823] (-) TimerEvent: {}
+[35.364055] (-) TimerEvent: {}
+[35.464298] (-) TimerEvent: {}
+[35.565512] (-) TimerEvent: {}
+[35.665788] (-) TimerEvent: {}
+[35.766030] (-) TimerEvent: {}
+[35.866297] (-) TimerEvent: {}
+[35.966549] (-) TimerEvent: {}
+[36.066776] (-) TimerEvent: {}
+[36.167057] (-) TimerEvent: {}
+[36.267308] (-) TimerEvent: {}
+[36.367548] (-) TimerEvent: {}
+[36.467831] (-) TimerEvent: {}
+[36.568102] (-) TimerEvent: {}
+[36.668377] (-) TimerEvent: {}
+[36.769284] (-) TimerEvent: {}
+[36.869566] (-) TimerEvent: {}
+[36.969949] (-) TimerEvent: {}
+[37.070229] (-) TimerEvent: {}
+[37.170508] (-) TimerEvent: {}
+[37.270756] (-) TimerEvent: {}
+[37.371029] (-) TimerEvent: {}
+[37.471299] (-) TimerEvent: {}
+[37.571556] (-) TimerEvent: {}
+[37.671838] (-) TimerEvent: {}
+[37.772107] (-) TimerEvent: {}
+[37.872372] (-) TimerEvent: {}
+[37.972618] (-) TimerEvent: {}
+[38.072885] (-) TimerEvent: {}
+[38.173154] (-) TimerEvent: {}
+[38.273423] (-) TimerEvent: {}
+[38.373710] (-) TimerEvent: {}
+[38.473972] (-) TimerEvent: {}
+[38.574246] (-) TimerEvent: {}
+[38.581135] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable simple_service_client\x1b[0m\n'}
+[38.674387] (-) TimerEvent: {}
+[38.747268] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 71%] Built target simple_service_client\n'}
+[38.767317] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/simple_parameter.dir/src/simple_parameter.cpp.o\x1b[0m\n'}
+[38.774507] (-) TimerEvent: {}
+[38.874739] (-) TimerEvent: {}
+[38.974998] (-) TimerEvent: {}
+[39.075266] (-) TimerEvent: {}
+[39.175661] (-) TimerEvent: {}
+[39.276128] (-) TimerEvent: {}
+[39.376531] (-) TimerEvent: {}
+[39.477013] (-) TimerEvent: {}
+[39.577291] (-) TimerEvent: {}
+[39.677546] (-) TimerEvent: {}
+[39.777783] (-) TimerEvent: {}
+[39.878059] (-) TimerEvent: {}
+[39.978325] (-) TimerEvent: {}
+[40.078555] (-) TimerEvent: {}
+[40.178825] (-) TimerEvent: {}
+[40.279090] (-) TimerEvent: {}
+[40.379357] (-) TimerEvent: {}
+[40.479608] (-) TimerEvent: {}
+[40.579876] (-) TimerEvent: {}
+[40.680157] (-) TimerEvent: {}
+[40.780432] (-) TimerEvent: {}
+[40.880677] (-) TimerEvent: {}
+[40.980950] (-) TimerEvent: {}
+[41.081183] (-) TimerEvent: {}
+[41.181450] (-) TimerEvent: {}
+[41.281770] (-) TimerEvent: {}
+[41.382052] (-) TimerEvent: {}
+[41.482320] (-) TimerEvent: {}
+[41.582545] (-) TimerEvent: {}
+[41.681143] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable simple_parameter\x1b[0m\n'}
+[41.682617] (-) TimerEvent: {}
+[41.782848] (-) TimerEvent: {}
+[41.805837] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 85%] Built target simple_parameter\n'}
+[41.826572] (bumperbot_cpp_examples) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o\x1b[0m\n'}
+[41.882967] (-) TimerEvent: {}
+[41.983228] (-) TimerEvent: {}
+[42.083500] (-) TimerEvent: {}
+[42.183755] (-) TimerEvent: {}
+[42.284024] (-) TimerEvent: {}
+[42.384294] (-) TimerEvent: {}
+[42.484893] (-) TimerEvent: {}
+[42.585156] (-) TimerEvent: {}
+[42.685469] (-) TimerEvent: {}
+[42.785723] (-) TimerEvent: {}
+[42.886078] (-) TimerEvent: {}
+[42.986324] (-) TimerEvent: {}
+[43.086665] (-) TimerEvent: {}
+[43.187220] (-) TimerEvent: {}
+[43.287744] (-) TimerEvent: {}
+[43.388007] (-) TimerEvent: {}
+[43.488275] (-) TimerEvent: {}
+[43.588566] (-) TimerEvent: {}
+[43.688821] (-) TimerEvent: {}
+[43.789090] (-) TimerEvent: {}
+[43.889359] (-) TimerEvent: {}
+[43.989633] (-) TimerEvent: {}
+[44.089911] (-) TimerEvent: {}
+[44.190251] (-) TimerEvent: {}
+[44.290537] (-) TimerEvent: {}
+[44.390783] (-) TimerEvent: {}
+[44.491058] (-) TimerEvent: {}
+[44.591349] (-) TimerEvent: {}
+[44.691606] (-) TimerEvent: {}
+[44.791927] (-) TimerEvent: {}
+[44.892412] (-) TimerEvent: {}
+[44.992925] (-) TimerEvent: {}
+[45.093427] (-) TimerEvent: {}
+[45.193955] (-) TimerEvent: {}
+[45.294383] (-) TimerEvent: {}
+[45.395028] (-) TimerEvent: {}
+[45.495516] (-) TimerEvent: {}
+[45.596331] (-) TimerEvent: {}
+[45.696599] (-) TimerEvent: {}
+[45.797059] (-) TimerEvent: {}
+[45.897305] (-) TimerEvent: {}
+[45.997634] (-) TimerEvent: {}
+[46.097884] (-) TimerEvent: {}
+[46.198203] (-) TimerEvent: {}
+[46.298441] (-) TimerEvent: {}
+[46.398766] (-) TimerEvent: {}
+[46.499002] (-) TimerEvent: {}
+[46.599328] (-) TimerEvent: {}
+[46.699603] (-) TimerEvent: {}
+[46.799921] (-) TimerEvent: {}
+[46.900201] (-) TimerEvent: {}
+[47.000439] (-) TimerEvent: {}
+[47.100687] (-) TimerEvent: {}
+[47.200922] (-) TimerEvent: {}
+[47.301169] (-) TimerEvent: {}
+[47.401405] (-) TimerEvent: {}
+[47.501649] (-) TimerEvent: {}
+[47.601886] (-) TimerEvent: {}
+[47.702123] (-) TimerEvent: {}
+[47.802389] (-) TimerEvent: {}
+[47.902643] (-) TimerEvent: {}
+[48.003067] (-) TimerEvent: {}
+[48.103337] (-) TimerEvent: {}
+[48.203551] (-) TimerEvent: {}
+[48.303814] (-) TimerEvent: {}
+[48.404086] (-) TimerEvent: {}
+[48.504367] (-) TimerEvent: {}
+[48.604622] (-) TimerEvent: {}
+[48.705031] (-) TimerEvent: {}
+[48.809521] (-) TimerEvent: {}
+[48.909905] (-) TimerEvent: {}
+[49.010256] (-) TimerEvent: {}
+[49.110524] (-) TimerEvent: {}
+[49.210791] (-) TimerEvent: {}
+[49.311105] (-) TimerEvent: {}
+[49.411362] (-) TimerEvent: {}
+[49.512045] (-) TimerEvent: {}
+[49.612406] (-) TimerEvent: {}
+[49.712776] (-) TimerEvent: {}
+[49.813247] (-) TimerEvent: {}
+[49.914528] (-) TimerEvent: {}
+[49.976567] (bumperbot_cpp_examples) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable simple_subscriber\x1b[0m\n'}
+[50.014635] (-) TimerEvent: {}
+[50.114937] (-) TimerEvent: {}
+[50.215379] (-) TimerEvent: {}
+[50.315650] (-) TimerEvent: {}
+[50.392797] (bumperbot_cpp_examples) StdoutLine: {'line': b'[100%] Built target simple_subscriber\n'}
+[50.409561] (bumperbot_cpp_examples) CommandEnded: {'returncode': 0}
+[50.409937] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'install'}
+[50.409970] (bumperbot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/bumperbot_ws/build/bumperbot_cpp_examples'], 'cwd': '/root/bumperbot_ws/build/bumperbot_cpp_examples', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', '9ff77720e75e'), ('GIT_ASKPASS', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/root/bumperbot_ws/install/bumperbot_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/helpers/browser.sh'), ('HOME', '/root'), ('TERM_PROGRAM_VERSION', '1.109.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-6fa18c5f-89e5-4b9b-b25a-01ca7593a08a.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('COLCON_PREFIX_PATH', '/root/bumperbot_ws/install'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/root/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/root/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/root/.vscode-server/bin/bdd88df003631aaa0bcbe057cb0a940b80a476fa/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock","/tmp/.X11-unix/X20","/root/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':20'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/root/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5d029c84dfbbe090.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/root/.vscode-server/data/User/workspaceStorage/6b17eeba2bf35175374ab3c5a79bf81b/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-880172e447.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/tmp/vscode-ssh-auth-cef0f1a6-c428-49c3-879d-09eeeebbfdbf.sock'), ('AMENT_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X20'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/root/bumperbot_ws/build/bumperbot_cpp_examples'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/bumperbot_ws/install/bumperbot_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/bumperbot_ws/install/bumperbot_msgs:/root/bumperbot_ws/install/bumperbot_description:/opt/ros/humble')]), 'shell': False}
+[50.415742] (-) TimerEvent: {}
+[50.433213] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[50.433368] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include\n'}
+[50.433443] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples\n'}
+[50.433516] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_turtlesim_kinematics.hpp\n'}
+[50.433582] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_service_client.hpp\n'}
+[50.433648] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_service_server.hpp\n'}
+[50.433709] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/include/include/bumperbot_cpp_examples/simple_tf_kinematics.hpp\n'}
+[50.433770] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher\n'}
+[50.433831] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_publisher" to ""\n'}
+[50.433892] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber\n'}
+[50.433952] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_subscriber" to ""\n'}
+[50.434011] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter\n'}
+[50.434072] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_parameter" to ""\n'}
+[50.434132] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_turtlesim_kinematics\n'}
+[50.434192] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_turtlesim_kinematics" to ""\n'}
+[50.434251] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_tf_kinematics\n'}
+[50.434311] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_tf_kinematics" to ""\n'}
+[50.434374] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_server\n'}
+[50.434447] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_server" to ""\n'}
+[50.434519] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_client\n'}
+[50.439258] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/root/bumperbot_ws/install/bumperbot_cpp_examples/lib/bumperbot_cpp_examples/simple_service_client" to ""\n'}
+[50.441751] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_examples\n'}
+[50.441839] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_examples\n'}
+[50.441902] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.sh\n'}
+[50.441961] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.dsv\n'}
+[50.442018] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.sh\n'}
+[50.442074] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.dsv\n'}
+[50.442129] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.bash\n'}
+[50.442185] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.sh\n'}
+[50.442240] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.zsh\n'}
+[50.442296] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.dsv\n'}
+[50.442351] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv\n'}
+[50.442407] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/packages/bumperbot_cpp_examples\n'}
+[50.442469] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig.cmake\n'}
+[50.442542] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig-version.cmake\n'}
+[50.442598] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /root/bumperbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.xml\n'}
+[50.442659] (bumperbot_cpp_examples) CommandEnded: {'returncode': 0}
+[50.459243] (bumperbot_cpp_examples) JobEnded: {'identifier': 'bumperbot_cpp_examples', 'rc': 0}
+[50.460512] (-) EventReactorShutdown: {}

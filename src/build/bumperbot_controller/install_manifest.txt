@@ -1,0 +1,17 @@
+/root/bumperbot_ws/src/install/bumperbot_controller/share/$(PROJECT_NAME)/config/bumperbot_controllers.yaml
+/root/bumperbot_ws/src/install/bumperbot_controller/share/$(PROJECT_NAME)/launch/controller.launch.py
+/root/bumperbot_ws/src/install/bumperbot_controller/share/ament_index/resource_index/package_run_dependencies/bumperbot_controller
+/root/bumperbot_ws/src/install/bumperbot_controller/share/ament_index/resource_index/parent_prefix_path/bumperbot_controller
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.sh
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/environment/ament_prefix_path.dsv
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/environment/path.sh
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/environment/path.dsv
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/local_setup.bash
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/local_setup.sh
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/local_setup.zsh
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/local_setup.dsv
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/package.dsv
+/root/bumperbot_ws/src/install/bumperbot_controller/share/ament_index/resource_index/packages/bumperbot_controller
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig.cmake
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/cmake/bumperbot_controllerConfig-version.cmake
+/root/bumperbot_ws/src/install/bumperbot_controller/share/bumperbot_controller/package.xml

@@ -1,0 +1,61 @@
+[0.048s] Invoking command in '/root/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_description -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_description
+[0.132s] -- The C compiler identification is GNU 11.4.0
+[0.273s] -- The CXX compiler identification is GNU 11.4.0
+[0.301s] -- Detecting C compiler ABI info
+[0.504s] -- Detecting C compiler ABI info - done
+[0.526s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.526s] -- Detecting C compile features
+[0.526s] -- Detecting C compile features - done
+[0.532s] -- Detecting CXX compiler ABI info
+[0.674s] -- Detecting CXX compiler ABI info - done
+[0.674s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.674s] -- Detecting CXX compile features
+[0.675s] -- Detecting CXX compile features - done
+[0.675s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.922s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.099s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.228s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.229s] -- Added test 'lint_cmake' to check CMake code style
+[1.229s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.231s] -- Added test 'xmllint' to check XML markup files
+[1.232s] -- Configuring done
+[1.236s] -- Generating done
+[1.237s] -- Build files have been written to: /root/bumperbot_ws/build/bumperbot_description
+[1.245s] Invoked command in '/root/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/bumperbot_ws/src/bumperbot_description -DCMAKE_INSTALL_PREFIX=/root/bumperbot_ws/install/bumperbot_description
+[1.248s] Invoking command in '/root/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_description -- -j4 -l4
+[1.337s] Invoked command in '/root/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_description -- -j4 -l4
+[1.346s] Invoking command in '/root/bumperbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_description
+[1.357s] -- Install configuration: ""
+[1.357s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes
+[1.358s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/can.STL
+[1.358s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_left_link.STL
+[1.359s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_front_link.STL
+[1.362s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_right_link.STL
+[1.363s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/base_link.STL
+[1.388s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/imu_link.STL
+[1.389s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_rear_link.STL
+[1.391s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf
+[1.391s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot_ros2_control.xacro
+[1.391s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot.urdf.xacro
+[1.391s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot_gazebo.xacro
+[1.394s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch/display.launch.py
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/launch/gazebo.launch.py
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/rviz
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/rviz/display.rviz
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh
+[1.395s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv
+[1.399s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description
+[1.400s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake
+[1.400s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake
+[1.402s] -- Installing: /root/bumperbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml
+[1.410s] Invoked command in '/root/bumperbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_description

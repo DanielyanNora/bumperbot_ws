@@ -1,0 +1,15 @@
+/root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/package_run_dependencies/bumperbot_utils
+/root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/parent_prefix_path/bumperbot_utils
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/ament_prefix_path.sh
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/ament_prefix_path.dsv
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/path.sh
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/path.dsv
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.bash
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.sh
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.zsh
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.dsv
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/package.dsv
+/root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/packages/bumperbot_utils
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/cmake/bumperbot_utilsConfig.cmake
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/cmake/bumperbot_utilsConfig-version.cmake
+/root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/package.xml

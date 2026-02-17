@@ -1,0 +1,20 @@
+[0.024s] Invoking command in '/root/bumperbot_ws/build/bumperbot_utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_utils -- -j4 -l4
+[0.075s] Invoked command in '/root/bumperbot_ws/build/bumperbot_utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /root/bumperbot_ws/build/bumperbot_utils -- -j4 -l4
+[0.083s] Invoking command in '/root/bumperbot_ws/build/bumperbot_utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_utils
+[0.114s] -- Install configuration: ""
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/package_run_dependencies/bumperbot_utils
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/parent_prefix_path/bumperbot_utils
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/ament_prefix_path.sh
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/ament_prefix_path.dsv
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/path.sh
+[0.114s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/environment/path.dsv
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.bash
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.sh
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.zsh
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/local_setup.dsv
+[0.115s] -- Installing: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/package.dsv
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/ament_index/resource_index/packages/bumperbot_utils
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/cmake/bumperbot_utilsConfig.cmake
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/cmake/bumperbot_utilsConfig-version.cmake
+[0.115s] -- Up-to-date: /root/bumperbot_ws/install/bumperbot_utils/share/bumperbot_utils/package.xml
+[0.182s] Invoked command in '/root/bumperbot_ws/build/bumperbot_utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /root/bumperbot_ws/build/bumperbot_utils

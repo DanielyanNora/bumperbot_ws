@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+
+<robot name="bumperbot" xmlns:xacro="http://wwww.ros.org/wiki/xacro">
+
+    <gazebo referance="wheel_right_link">
+        <mu1>100000000000000.0</mu1>
+        <mu2>100000000000000.0</mu2>
+        <kp>1000000000000.0</kp>
+        <kd>10.0</kd>
+        <mindepth>0.001</mindepth>
+        <maxVel>0.1</maxVel>
+        <fdir>1 0 0</fdir>
+    </gazebo>
+
+    <gazebo referance="wheel_left_link">
+        <mu1>100000000000000.0</mu1>
+        <mu2>100000000000000.0</mu2>
+        <kp>1000000000000.0</kp>
+        <kd>10.0</kd>
+        <mindepth>0.001</mindepth>
+        <maxVel>0.1</maxVel>
+        <fdir>1 0 0</fdir>
+    </gazebo>
+
+    <gazebo referance="caster_front_link">
+        <mu1>0.1</mu1>
+        <mu2>0.1</mu2>
+        <kp>1000000.0</kp>
+        <kd>100.0</kd>
+        <mindepth>0.001</mindepth>
+        <maxVel>0.1</maxVel>
+    </gazebo>
+
+    <gazebo referance="caster_rear_link">
+        <mu1>0.1</mu1>
+        <mu2>0.1</mu2>
+        <kp>1000000.0</kp>
+        <kd>100.0</kd>
+        <mindepth>0.001</mindepth>
+        <maxVel>0.1</maxVel>
+    </gazebo>
+
+    <gazebo>
+        <xacro:if value="$(arg is_ignition)">
+            <plugin filename="ign_ros2_control-system" name="ign_ros2_control::IgnitionROS2ControlPlugin">
+                <parameters>$(find bumperbot_controller)/config/bumperbot_controllers.yaml</parameters>
+            </plugin>
+        </xacro:if>
+
+        <xacro:unless value="$(arg is_ignition)">
+            <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+                <parameters>$(find bumperbot_controller)/config/bumperbot_controllers.yaml</parameters>
+            </plugin>
+        </xacro:unless>
+    </gazebo>
+
+</robot>

@@ -1,0 +1,2 @@
+/root/bumperbot_ws/build/bumperbot_msgs/rosidl_adapter/bumperbot_msgs:srv/AddTwoInts.idl
+/root/bumperbot_ws/build/bumperbot_msgs/rosidl_adapter/bumperbot_msgs:srv/GetTransform.idl
