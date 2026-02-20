@@ -1,7 +1,9 @@
 #pragma once
 #include <rclcpp/rclcpp.hpp>
+#include <rclcpp_action/rclcpp_action.hpp>
 #include <sensor_msgs/msg/laser_scan.hpp>
 #include <std_msgs/msg/bool.hpp>
+#include <twist_mux_msgs/action/joy_turbo.hpp>
 
 #include <cmath>
 
@@ -20,11 +22,14 @@ class SafetyStop : public rclcpp::Node
             DANGER = 2
         };
 
-        State state_;
-        double danger_distance_;
+        State state_, prev_state_;
+        double danger_distance_, warning_distance_;
 
         rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr laser_sub_;
         rclcpp::Publisher<std_msgs::msg::Bool>::SharedPtr safety_stop_pub_;
+
+        rclcpp_action::Client<twist_mux_msgs::action::JoyTurbo>::SharedPtr decrease_speed_client_;
+        rclcpp_action::Client<twist_mux_msgs::action::JoyTurbo>::SharedPtr increase_speed_client_;
 
         void laserCallback(const sensor_msgs::msg::LaserScan & msg);
 };
