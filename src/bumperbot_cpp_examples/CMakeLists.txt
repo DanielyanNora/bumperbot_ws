@@ -14,6 +14,8 @@ find_package(geometry_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(tf2)
 find_package(bumperbot_msgs REQUIRED)
+find_package(rclcpp_action REQUIRED)
+find_package(rclcpp_components REQUIRED)
 
 
 include_directories(include)
@@ -33,6 +35,12 @@ ament_target_dependencies(simple_turtlesim_kinematics rclcpp turtlesim)
 add_executable(simple_tf_kinematics src/simple_tf_kinematics.cpp)
 ament_target_dependencies(simple_tf_kinematics rclcpp tf2_ros tf2 geometry_msgs bumperbot_msgs)
 
+add_executable(simple_action_server src/simple_action_server.cpp)
+ament_target_dependencies(simple_action_server rclcpp rclcpp_action rclcpp_components bumperbot_msgs)
+
+add_executable(simple_action_client src/simple_action_client.cpp)
+ament_target_dependencies(simple_action_client rclcpp rclcpp_action bumperbot_msgs)
+
 add_executable(simple_service_server src/simple_service_server.cpp)
 ament_target_dependencies(simple_service_server rclcpp bumperbot_msgs)
 
@@ -45,6 +53,8 @@ install(
 )
 
 install(TARGETS
+  simple_action_server
+  simple_action_client
   simple_publisher
   simple_subscriber
   simple_parameter
