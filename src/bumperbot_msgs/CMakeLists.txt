@@ -13,6 +13,7 @@ find_package(geometry_msgs REQUIRED)
 ament_export_dependencies(rosidl_default_runtime)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
+  "action/Fibonacci.action"
   "srv/AddTwoInts.srv"
   "srv/GetTransform.srv"
   DEPENDENCIES geometry_msgs

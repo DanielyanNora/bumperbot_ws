@@ -42,7 +42,7 @@ rclcpp_action::CancelResponse SimpleActionServer::cancelCallback(
 void SimpleActionServer::acceptedCallback(
     const std::shared_ptr<rclcpp_action::ServerGoalHandle<bumperbot_msgs::action::Fibonacci>> goal_handle)
 {
-    std::thread{std::bind(&SimpleActionServer::execute, this, _1), goal_handle}.detach();
+    std::thread{[this, goal_handle]() { execute(goal_handle); }}.detach();
 }
 
 void SimpleActionServer::execute(
@@ -80,6 +80,6 @@ void SimpleActionServer::execute(
     }
 }
 
-}  // namespace bumperbot_cpp_examples
+}
 
 RCLCPP_COMPONENTS_REGISTER_NODE(bumperbot_cpp_examples::SimpleActionServer)

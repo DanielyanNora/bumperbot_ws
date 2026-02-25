@@ -2,8 +2,8 @@
 
 #include <rclcpp/rclcpp.hpp>
 #include <rclcpp_action/rclcpp_action.hpp>
+#include <rclcpp_components/register_node_macro.hpp>
 #include "bumperbot_msgs/action/fibonacci.hpp"
-#include <rclcpp_components/component_manager.hpp>
 
 namespace bumperbot_cpp_examples
 {

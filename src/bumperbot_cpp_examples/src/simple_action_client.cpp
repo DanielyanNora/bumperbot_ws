@@ -36,11 +36,26 @@ namespace bumperbot_cpp_examples
             {this->feedbackCallback(goal_handle, feedback);};
         send_goal_options.result_callback = [this] (const rclcpp_action::ClientGoalHandle<bumperbot_msgs::action::Fibonacci>::WrappedResult result)
             {this->resultCallback(result);};
+
+        client_->async_send_goal(goal_msg, send_goal_options);
+    }
+
+    void SimpleActionClient::goalCallback(const rclcpp_action::ClientGoalHandle<bumperbot_msgs::action::Fibonacci>::SharedPtr & goal_handle)
+    {
+        if (!goal_handle)
+        {
+            RCLCPP_ERROR(get_logger(), "Goal was rejected by server");
+        }
+        else
+        {
+            RCLCPP_INFO(get_logger(), "Goal accepted by server, waiting for result");
+        }
     }
 
     void SimpleActionClient::feedbackCallback(rclcpp_action::ClientGoalHandle<bumperbot_msgs::action::Fibonacci>::SharedPtr goal_handle,
                 const std::shared_ptr<const bumperbot_msgs::action::Fibonacci::Feedback> feedback)
     {
+        (void)goal_handle;
         std::stringstream ss;
         ss << "Next number in sequence recieved: ";
 

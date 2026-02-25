@@ -19,6 +19,7 @@
   <depend>bumperbot_msgs</depend>
   <depend>rclcpp_action</depend>
   <depend>rclcpp_components</depend>
+  <depend>rclcpp_lifecycle</depend>
 
 
   <test_depend>ament_lint_auto</test_depend>

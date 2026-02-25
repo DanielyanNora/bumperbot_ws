@@ -32,4 +32,4 @@ private:
     void execute(
         const std::shared_ptr<rclcpp_action::ServerGoalHandle<bumperbot_msgs::action::Fibonacci>> goal_handle);
 };
-}  // namespace bumperbot_cpp_examples
+}

@@ -40,6 +40,13 @@ ament_target_dependencies(
   tf2_ros
 )
 
+add_executable(twist_relay src/twist_relay.cpp)
+ament_target_dependencies(
+  twist_relay
+  rclcpp
+  geometry_msgs
+)
+
 target_link_libraries(simple_controller
   Eigen3::Eigen
 )
@@ -52,6 +59,7 @@ install(
 install(TARGETS
   simple_controller
   noisy_controller
+  twist_relay
   DESTINATION lib/${PROJECT_NAME}
 )
 

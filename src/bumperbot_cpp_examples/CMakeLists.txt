@@ -16,6 +16,7 @@ find_package(tf2)
 find_package(bumperbot_msgs REQUIRED)
 find_package(rclcpp_action REQUIRED)
 find_package(rclcpp_components REQUIRED)
+find_package(rclcpp_lifecycle REQUIRED)
 
 
 include_directories(include)
@@ -35,11 +36,21 @@ ament_target_dependencies(simple_turtlesim_kinematics rclcpp turtlesim)
 add_executable(simple_tf_kinematics src/simple_tf_kinematics.cpp)
 ament_target_dependencies(simple_tf_kinematics rclcpp tf2_ros tf2 geometry_msgs bumperbot_msgs)
 
-add_executable(simple_action_server src/simple_action_server.cpp)
-ament_target_dependencies(simple_action_server rclcpp rclcpp_action rclcpp_components bumperbot_msgs)
+add_library(simple_action_server_component SHARED src/simple_action_server.cpp)
+ament_target_dependencies(simple_action_server_component rclcpp rclcpp_action rclcpp_components bumperbot_msgs)
+rclcpp_components_register_nodes(simple_action_server_component "bumperbot_cpp_examples::SimpleActionServer")
 
-add_executable(simple_action_client src/simple_action_client.cpp)
-ament_target_dependencies(simple_action_client rclcpp rclcpp_action bumperbot_msgs)
+add_executable(simple_action_server src/simple_action_server_main.cpp)
+target_link_libraries(simple_action_server simple_action_server_component)
+ament_target_dependencies(simple_action_server rclcpp)
+
+add_library(simple_action_client_component SHARED src/simple_action_client.cpp)
+ament_target_dependencies(simple_action_client_component rclcpp rclcpp_action rclcpp_components bumperbot_msgs)
+rclcpp_components_register_nodes(simple_action_client_component "bumperbot_cpp_examples::SimpleActionClient")
+
+add_executable(simple_action_client src/simple_action_client_main.cpp)
+target_link_libraries(simple_action_client simple_action_client_component)
+ament_target_dependencies(simple_action_client rclcpp)
 
 add_executable(simple_service_server src/simple_service_server.cpp)
 ament_target_dependencies(simple_service_server rclcpp bumperbot_msgs)
@@ -47,9 +58,20 @@ ament_target_dependencies(simple_service_server rclcpp bumperbot_msgs)
 add_executable(simple_service_client src/simple_service_client.cpp)
 ament_target_dependencies(simple_service_client rclcpp bumperbot_msgs)
 
+add_executable(simple_lifecycle_node src/simple_lifecycle_node.cpp)
+ament_target_dependencies(simple_lifecycle_node rclcpp rclcpp_lifecycle std_msgs)
+
 install(
   DIRECTORY include
   DESTINATION include
+)
+
+install(TARGETS
+  simple_action_server_component
+  simple_action_client_component
+  ARCHIVE DESTINATION lib
+  LIBRARY DESTINATION lib
+  RUNTIME DESTINATION bin
 )
 
 install(TARGETS
@@ -62,6 +84,7 @@ install(TARGETS
   simple_tf_kinematics
   simple_service_server
   simple_service_client
+  simple_lifecycle_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
