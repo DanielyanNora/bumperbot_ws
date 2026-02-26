@@ -4,7 +4,7 @@
 
 using namespace std::chrono_literals;
 
-SimpleQosPublisher::SimpleQosPublisher() : Node ("simple_qos_publisher"), counter_{0}, qos_profile_pub_{10} 
+SimpleQosPublisher::SimpleQosPublisher() : Node ("simple_qos_publisher"), qos_profile_pub_{10}, counter_{0}
 {
 	
 }
