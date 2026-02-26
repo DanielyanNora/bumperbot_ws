@@ -88,7 +88,6 @@ def generate_launch_description():
             "--controller-manager",
             "/controller_manager",
         ],
-        condition=UnlessCondition(use_simple_controller)
     )
 
     wheel_controller_spawner = Node(
@@ -133,6 +132,14 @@ def generate_launch_description():
 
     noisy_controller_launch = OpaqueFunction(function=noisy_controller)
 
+    twist_relay = Node(
+        package="bumperbot_controller",
+        executable="twist_relay",
+        remappings=[
+            ("/bumperbot_controller/cmd_vel_stamped", "/bumperbot_controller/cmd_vel")
+        ]
+    )
+
     return LaunchDescription(
         [
             use_python_arg,
@@ -146,4 +153,5 @@ def generate_launch_description():
             wheel_controller_spawner,
             simple_controller,
             noisy_controller_launch,
+            twist_relay,
         ])
