@@ -1,6 +1,6 @@
 #include "bumperbot_cpp_examples/simple_qos_subscriber.hpp"
 
-SimpleQosSubscriber::SimpleQosSubscriber() : Node("simpel_qos_subscriber"), qos_profile_sub_{10}
+SimpleQosSubscriber::SimpleQosSubscriber() : Node("simple_qos_subscriber"), qos_profile_sub_{10}
 {
 
 }
@@ -41,7 +41,7 @@ void SimpleQosSubscriber::init()
     else if(durability == "transient_local")
     {
         qos_profile_sub_.durability(RMW_QOS_POLICY_DURABILITY_TRANSIENT_LOCAL);
-        RCLCPP_INFO(get_logger(), "[Durability]: Trancient Local");
+        RCLCPP_INFO(get_logger(), "[Durability]: Transient Local");
     }
     else if(durability == "system_default")
     {
