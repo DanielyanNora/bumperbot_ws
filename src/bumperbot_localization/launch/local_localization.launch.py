@@ -8,6 +8,13 @@ import os
 
 def generate_launch_description():
 
+    use_sim_time_arg = DeclareLaunchArgument(
+        "use_sim_time",
+        default_value="true"
+    )
+
+    use_sim_time = LaunchConfiguration("use_sim_time")
+
     static_transform_publisher = Node(
         package="tf2_ros",
         executable="static_transform_publisher",
@@ -17,6 +24,7 @@ def generate_launch_description():
             "--frame-id", "base_link",
             "--child-frame-id", "imu_link",
         ],
+        parameters=[{"use_sim_time": use_sim_time}],
     )
 
     robot_localization = Node(
@@ -24,16 +32,21 @@ def generate_launch_description():
         executable="ekf_node",
         name="ekf_filter_node",
         output="screen",
-        parameters=[os.path.join(get_package_share_directory("bumperbot_localization"), "config", "ekf.yaml")],
+        parameters=[
+            os.path.join(get_package_share_directory("bumperbot_localization"), "config", "ekf.yaml"),
+            {"use_sim_time": use_sim_time},
+        ],
     )
 
     imu_republisher_cpp = Node(
         package="bumperbot_localization",
-        executable="imu_republisher"
+        executable="imu_republisher",
+        parameters=[{"use_sim_time": use_sim_time}],
     )
 
     return LaunchDescription([
+        use_sim_time_arg,
         static_transform_publisher,
         robot_localization,
-        imu_republisher_cpp,   
+        imu_republisher_cpp,
     ])
