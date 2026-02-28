@@ -21,12 +21,13 @@ namespace bumperbot_mapping
     Pose coordinatesToPose(const double px, const double py, const nav_msgs::msg::MapMetaData & map_info     );
 
     bool poseOnMap(const Pose & pose, const nav_msgs::msg::MapMetaData & map_info);
-    
 
-    class MappingWihtKnownPoses : public rclcpp::Node
+    std::vector<Pose> bresenham(const Pose & start, const Pose & end);
+
+    class MappingWithKnownPoses : public rclcpp::Node
     {
         public:
-            MappingWihtKnownPoses(const std::string & name);
+            MappingWithKnownPoses(const std::string & name);
             void init();
         private:
             nav_msgs::msg::OccupancyGrid map_;

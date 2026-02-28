@@ -1,6 +1,8 @@
 #include "bumperbot_mapping/mapping_with_known_poses.hpp"
 #include <geometry_msgs/msg/transform_stamped.hpp>
 #include <tf2/utils.hpp>
+#include <tf2_geometry_msgs/tf2_geometry_msgs.hpp>
+#include <cmath>
 
 namespace bumperbot_mapping
 {
@@ -25,11 +27,43 @@ namespace bumperbot_mapping
         return (map_info.width * pose.y + pose.x);
     }
 
-    MappingWihtKnownPoses::MappingWihtKnownPoses(const std::string & name) : Node(name)
-    {                                                                                                         
-    }                                                                                      
+    std::vector<Pose> bresenham(const Pose & start, const Pose & end)
+    {
+        std::vector<Pose> points;
+        int dx = std::abs(end.x - start.x);
+        int dy = -std::abs(end.y - start.y);
+        int sx = (start.x < end.x) ? 1 : -1;
+        int sy = (start.y < end.y) ? 1 : -1;
+        int err = dx + dy;
 
-    void MappingWihtKnownPoses::init()
+        int x = start.x;
+        int y = start.y;
+
+        while (true)
+        {
+            points.push_back(Pose(x, y));
+            if (x == end.x && y == end.y)
+                break;
+            int e2 = 2 * err;
+            if (e2 >= dy)
+            {
+                err += dy;
+                x += sx;
+            }
+            if (e2 <= dx)
+            {
+                err += dx;
+                y += sy;
+            }
+        }
+        return points;
+    }
+
+    MappingWithKnownPoses::MappingWithKnownPoses(const std::string & name) : Node(name)
+    {
+    }
+
+    void MappingWithKnownPoses::init()
     {
         declare_parameter<double>("width", 50.0);
         declare_parameter<double>("height", 50.0);
@@ -50,7 +84,7 @@ namespace bumperbot_mapping
         tf_listener_ = std::make_shared<tf2_ros::TransformListener>(*tf_buffer_);
 
         map_pub_ = create_publisher<nav_msgs::msg::OccupancyGrid>("map", rclcpp::QoS(1).transient_local());
-        scan_sub_ =create_subscription<sensor_msgs::msg::LaserScan>("scan", 10,
+        scan_sub_ = create_subscription<sensor_msgs::msg::LaserScan>("scan", rclcpp::SensorDataQoS(),
             [this] (const sensor_msgs::msg::LaserScan & scan)
             {
                 this->scanCallback(scan);
@@ -62,7 +96,7 @@ namespace bumperbot_mapping
         });
     }
 
-    void MappingWihtKnownPoses::scanCallback(const sensor_msgs::msg::LaserScan & scan)
+    void MappingWithKnownPoses::scanCallback(const sensor_msgs::msg::LaserScan & scan)
     {
         geometry_msgs::msg::TransformStamped t;
 
@@ -75,18 +109,54 @@ namespace bumperbot_mapping
             return;
         }
 
-        Pose robot_p = coordinatesToPose(t.transform.translation.x, t.transform.translation.y, map_.info);
+        double sensor_x = t.transform.translation.x;
+        double sensor_y = t.transform.translation.y;
+        double sensor_yaw = tf2::getYaw(t.transform.rotation);
 
-        if(!poseOnMap(robot_p, map_.info))
+        Pose sensor_p = coordinatesToPose(sensor_x, sensor_y, map_.info);
+
+        if(!poseOnMap(sensor_p, map_.info))
         {
             RCLCPP_ERROR(get_logger(), "The robot is out of the Map");
             return;
         }
-        unsigned int robot_cell = poseToCell(robot_p, map_.info);
-        map_.data.at(robot_cell) = 100;
+
+        for (size_t i = 0; i < scan.ranges.size(); i++)
+        {
+            double range = scan.ranges[i];
+            if (std::isinf(range) || std::isnan(range))
+                continue;
+
+            bool hit_obstacle = (range < scan.range_max);
+
+            double angle = scan.angle_min + i * scan.angle_increment + sensor_yaw;
+            double obstacle_x = sensor_x + range * std::cos(angle);
+            double obstacle_y = sensor_y + range * std::sin(angle);
+
+            Pose obstacle_p = coordinatesToPose(obstacle_x, obstacle_y, map_.info);
+
+            std::vector<Pose> ray = bresenham(sensor_p, obstacle_p);
+
+            // Mark all cells along the ray as free (except the last one)
+            for (size_t j = 0; j < ray.size() - 1; j++)
+            {
+                if (poseOnMap(ray[j], map_.info))
+                {
+                    unsigned int cell = poseToCell(ray[j], map_.info);
+                    map_.data.at(cell) = 0;
+                }
+            }
+
+            // Mark the endpoint as occupied if the ray hit an obstacle
+            if (hit_obstacle && poseOnMap(obstacle_p, map_.info))
+            {
+                unsigned int cell = poseToCell(obstacle_p, map_.info);
+                map_.data.at(cell) = 100;
+            }
+        }
     }
 
-    void MappingWihtKnownPoses::timerCallback()
+    void MappingWithKnownPoses::timerCallback()
     {
         map_.header.stamp = get_clock()->now();
         map_pub_->publish(map_);
@@ -96,7 +166,7 @@ namespace bumperbot_mapping
 int main(int argc, char * argv[])
 {
     rclcpp::init(argc, argv);
-    auto node = std::make_shared<bumperbot_mapping::MappingWihtKnownPoses>("mapping_with_known_poses");
+    auto node = std::make_shared<bumperbot_mapping::MappingWithKnownPoses>("mapping_with_known_poses");
     node->init();
     rclcpp::spin(node);
     rclcpp::shutdown();
