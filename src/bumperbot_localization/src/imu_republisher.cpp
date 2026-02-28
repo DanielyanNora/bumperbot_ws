@@ -1,29 +1,29 @@
 #include <rclcpp/rclcpp.hpp>
 #include <sensor_msgs/msg/imu.hpp>
 
-using namespace std::chrono_literals;
-
-rclcpp::Publisher<sensor_msgs::msg::Imu>::SharedPtr imu_pub;
-
-void imuCallback(const sensor_msgs::msg::Imu & imu)
+class ImuRepublisher : public rclcpp::Node
 {
-    sensor_msgs::msg::Imu new_imu;
-    new_imu = imu;
-    new_imu.header.frame_id = "base_footprint_ekf";
-    imu_pub->publish(new_imu);
-}
+public:
+    ImuRepublisher() : Node("imu_republisher_node")
+    {
+        imu_pub_ = create_publisher<sensor_msgs::msg::Imu>("imu_ekf", 10);
+        imu_sub_ = create_subscription<sensor_msgs::msg::Imu>("imu/out", 10,
+            [this](const sensor_msgs::msg::Imu & imu) {
+                sensor_msgs::msg::Imu new_imu = imu;
+                new_imu.header.frame_id = "base_footprint_ekf";
+                imu_pub_->publish(new_imu);
+            });
+    }
+
+private:
+    rclcpp::Publisher<sensor_msgs::msg::Imu>::SharedPtr imu_pub_;
+    rclcpp::Subscription<sensor_msgs::msg::Imu>::SharedPtr imu_sub_;
+};
 
 int main(int argc, char* argv[])
 {
-    rclcpp::init(argc,argv);
-    auto node = rclcpp::Node::make_shared("imu_republisher_node");
-    rclcpp::sleep_for(1s);
-
-    imu_pub = node->create_publisher<sensor_msgs::msg::Imu>("imu_ekf", 10);
-    auto imu_sub = node->create_subscription<sensor_msgs::msg::Imu>("imu/out", 10, imuCallback);
-
-    rclcpp::spin(node);
+    rclcpp::init(argc, argv);
+    rclcpp::spin(std::make_shared<ImuRepublisher>());
     rclcpp::shutdown();
-
     return 0;
 }
