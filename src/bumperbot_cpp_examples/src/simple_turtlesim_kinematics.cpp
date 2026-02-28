@@ -23,7 +23,7 @@ void SimpleTurtlesimKinematics::turtle2PoseCallback(const turtlesim::msg::Pose &
     float Ty = last_turtle2_pose_.y - last_turtle1_pose_.y;
 
     float theta_rad = last_turtle2_pose_.theta - last_turtle1_pose_.theta;
-    float theta_deg = 180 * theta_rad / 3.24;
+    float theta_deg = 180.0f * theta_rad / M_PI;
 
     RCLCPP_INFO_STREAM(get_logger(), "\nTranslation Vector turtle1 -> turtle2 \n" <<
             "Tx: " << Tx << "\n" <<
