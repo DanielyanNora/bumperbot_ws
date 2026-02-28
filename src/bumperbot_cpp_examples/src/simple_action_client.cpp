@@ -57,7 +57,7 @@ namespace bumperbot_cpp_examples
     {
         (void)goal_handle;
         std::stringstream ss;
-        ss << "Next number in sequence recieved: ";
+        ss << "Next number in sequence received: ";
 
         for(auto number : feedback->partial_sequence)
         {
@@ -76,7 +76,8 @@ namespace bumperbot_cpp_examples
             RCLCPP_ERROR(get_logger(), "Goal was aborted");
             return;
         case rclcpp_action::ResultCode::CANCELED:
-            RCLCPP_ERROR(get_logger(), "Goal was aborted");
+            RCLCPP_ERROR(get_logger(), "Goal was canceled");
+            return;
         default:
             RCLCPP_ERROR(get_logger(), "Unknown result code");
             return;
