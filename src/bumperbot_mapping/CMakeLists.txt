@@ -11,12 +11,13 @@ find_package(sensor_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(tf2 REQUIRED)
+find_package(tf2_geometry_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 
 include_directories(include)
 
 add_executable(mapping_with_known_poses src/mapping_with_known_poses.cpp)
-ament_target_dependencies(mapping_with_known_poses rclcpp sensor_msgs nav_msgs tf2_ros tf2 geometry_msgs)
+ament_target_dependencies(mapping_with_known_poses rclcpp sensor_msgs nav_msgs tf2_ros tf2 tf2_geometry_msgs geometry_msgs)
 
 install(
   DIRECTORY include
@@ -29,7 +30,7 @@ install(TARGETS
 )
 
 install(
-  DIRECTORY maps
+  DIRECTORY config launch maps
   DESTINATION share/${PROJECT_NAME}
 )
 
