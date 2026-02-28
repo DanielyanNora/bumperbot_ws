@@ -47,6 +47,11 @@ def generate_launch_description():
         default_value="true"
     )
 
+    use_sim_time_arg = DeclareLaunchArgument(
+        "use_sim_time",
+        default_value="true"
+    )
+
     wheel_radius_error_arg = DeclareLaunchArgument(
         "wheel_radius_error",
         default_value="0.005"
@@ -75,7 +80,7 @@ def generate_launch_description():
             "config_locks": os.path.join(bumperbot_controller_pkg, "config", "twist_mux_locks.yaml"),
             "config_topics": os.path.join(bumperbot_controller_pkg, "config", "twist_mux_topics.yaml"),
             "config_joy": os.path.join(bumperbot_controller_pkg, "config", "twist_mux_joy.yaml"),
-            "use_sim_time": "false",
+            "use_sim_time": LaunchConfiguration("use_sim_time"),
         }.items(),
     )
 
@@ -116,7 +121,8 @@ def generate_launch_description():
                 package="bumperbot_controller",
                 executable="simple_controller.py",
                 parameters=[{"wheel_radius": wheel_radius,
-                            "wheel_separation": wheel_separation}],
+                            "wheel_separation": wheel_separation,
+                            "use_sim_time": LaunchConfiguration("use_sim_time")}],
                 condition=IfCondition(use_python)
             ),
 
@@ -124,7 +130,8 @@ def generate_launch_description():
                 package="bumperbot_controller",
                 executable="simple_controller",
                 parameters=[{"wheel_radius": wheel_radius,
-                            "wheel_separation": wheel_separation}],
+                            "wheel_separation": wheel_separation,
+                            "use_sim_time": LaunchConfiguration("use_sim_time")}],
                 condition=UnlessCondition(use_python)
             )
         ]
@@ -148,6 +155,7 @@ def generate_launch_description():
             use_simple_controller_arg,
             wheel_radius_error_arg,
             wheel_separation_error_arg,
+            use_sim_time_arg,
             twist_mux_launch,
             joint_state_broadcaster_spawner,
             wheel_controller_spawner,
