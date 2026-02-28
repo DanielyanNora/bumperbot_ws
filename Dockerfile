@@ -36,6 +36,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-humble-ros2-control \
     ros-humble-ign-ros2-control \
     ros-humble-twist-mux \
+    # Joystick
+    ros-humble-joy \
+    ros-humble-joy-teleop \
     # Localization / navigation
     ros-humble-robot-localization \
     ros-humble-nav2-map-server \
