@@ -1,6 +1,7 @@
 #include <bumperbot_localization/odometry_motion_model.hpp>
 #include <geometry_msgs/msg/pose.hpp>
 #include <tf2/utils.hpp>
+#include <tf2_geometry_msgs/tf2_geometry_msgs.hpp>
 
 #include <cmath>
 #include <random>
@@ -59,7 +60,7 @@ void OdometryMotionModel::init()
     if (nr_samples_ > 0)
         samples_.poses = std::vector<geometry_msgs::msg::Pose>(nr_samples_, geometry_msgs::msg::Pose());
     else{
-        RCLCPP_FATAL_STREAM(get_logger(), "Invalid nomber of Samples requested: " << nr_samples_);
+        RCLCPP_FATAL_STREAM(get_logger(), "Invalid number of Samples requested: " << nr_samples_);
         return;
     }
 
@@ -95,26 +96,51 @@ void OdometryMotionModel::odomCallback(const nav_msgs::msg::Odometry & odom)
 
     double delta_rot1 = 0.0;
     if (sqrt(pow(odom_x_increment, 2) + pow(odom_y_increment, 2)) > 0.01)
-        delta_rot1 = angle_diff((odom_y_increment, odom_x_increment), yaw);
+        delta_rot1 = angle_diff(atan2(odom_y_increment, odom_x_increment), yaw);
     
     double delta_transl = sqrt(pow(odom_x_increment, 2) + pow(odom_y_increment, 2));
     double delta_rot2 = angle_diff(odom_theta_increment, delta_rot1);
 
-     double rot1_variance = alpha1_ * delta_rot1 + alpha2_ * delta_transl;
-     double transl_variance = alpha3_ * delta_transl + alpha4_ * (delta_rot1 + delta_rot2);
-     double rot2_variance = alpha1_ * delta_rot2 + alpha2_ * delta_transl;
+     double rot1_variance = alpha1_ * std::abs(delta_rot1) + alpha2_ * delta_transl;
+     double transl_variance = alpha3_ * delta_transl + alpha4_ * (std::abs(delta_rot1) + std::abs(delta_rot2));
+     double rot2_variance = alpha1_ * std::abs(delta_rot2) + alpha2_ * delta_transl;
 
      unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
      std::default_random_engine noise_generator(seed);
      std::normal_distribution<double> rot1_noise(0.0, rot1_variance);
      std::normal_distribution<double> transl_noise(0.0, transl_variance);
      std::normal_distribution<double> rot2_noise(0.0, rot2_variance);
+
+     for (auto & sample_pose : samples_.poses)
+     {
+         double noisy_rot1   = delta_rot1   - rot1_noise(noise_generator);
+         double noisy_transl = delta_transl - transl_noise(noise_generator);
+         double noisy_rot2   = delta_rot2   - rot2_noise(noise_generator);
+
+         sample_pose.position.x += noisy_transl * std::cos(last_odom_theta_ + noisy_rot1);
+         sample_pose.position.y += noisy_transl * std::sin(last_odom_theta_ + noisy_rot1);
+
+         tf2::Quaternion q;
+         double sample_yaw = tf2::getYaw(sample_pose.orientation);
+         q.setRPY(0.0, 0.0, sample_yaw + noisy_rot1 + noisy_rot2);
+         sample_pose.orientation.x = q.x();
+         sample_pose.orientation.y = q.y();
+         sample_pose.orientation.z = q.z();
+         sample_pose.orientation.w = q.w();
+     }
+
+     last_odom_x_ = odom.pose.pose.position.x;
+     last_odom_y_ = odom.pose.pose.position.y;
+     last_odom_theta_ = yaw;
+
+     samples_.header.stamp = odom.header.stamp;
+     pose_array_pub_->publish(samples_);
 }
 
 int main(int argc, char * argv[])
 {
     rclcpp::init(argc, argv);
-    auto node = std::make_shared<OdometryMotionModel>("kalman_filter");
+    auto node = std::make_shared<OdometryMotionModel>("odometry_motion_model");
     node->init();
     rclcpp::spin(node);
     rclcpp::shutdown();
