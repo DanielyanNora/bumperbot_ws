@@ -116,9 +116,13 @@ void SafetyStop::laserCallback(const sensor_msgs::msg::LaserScan & msg)
     {
         for(auto & zone : zones_.markers)
         {
-            zone.header.frame_id = msg.header.frame_id; 
+            zone.header.frame_id = msg.header.frame_id;
         }
         is_first_msg_ = false;
+    }
+    for(auto & zone : zones_.markers)
+    {
+        zone.header.stamp = now();
     }
     zones_pub_->publish(zones_);
 }
