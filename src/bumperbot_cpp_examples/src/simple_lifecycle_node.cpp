@@ -49,7 +49,7 @@ SimpleLifecycleNode::CallbackReturn SimpleLifecycleNode::on_deactivate(const rcl
 
 void SimpleLifecycleNode::msgCallback(const std_msgs::msg::String & msg)
 {
-    RCLCPP_INFO_STREAM(get_logger(), "LIfecycle node heard: " << msg.data.c_str());
+    RCLCPP_INFO_STREAM(get_logger(), "Lifecycle node heard: " << msg.data.c_str());
 }
 
 int main(int argc, char *argv[])
