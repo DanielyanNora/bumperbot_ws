@@ -11,13 +11,15 @@ def noisy_controller(context, *args, **kwargs):
     wheel_separation = float(LaunchConfiguration("wheel_separation").perform(context))
     wheel_radius_error = float(LaunchConfiguration("wheel_radius_error").perform(context))
     wheel_separation_error = float(LaunchConfiguration("wheel_separation_error").perform(context))
+    use_sim_time = LaunchConfiguration("use_sim_time").perform(context).lower() == "true"
 
     noisy_controller_cpp = Node(
         package="bumperbot_controller",
         executable="noisy_controller",
         parameters=[
-            {"wheel_radius" :wheel_radius + wheel_radius_error,
-             "wheel_separation": wheel_separation + wheel_separation_error}
+            {"wheel_radius": wheel_radius + wheel_radius_error,
+             "wheel_separation": wheel_separation + wheel_separation_error,
+             "use_sim_time": use_sim_time}
         ]
     )
 
@@ -142,6 +144,7 @@ def generate_launch_description():
     twist_relay = Node(
         package="bumperbot_controller",
         executable="twist_relay",
+        parameters=[{"use_sim_time": LaunchConfiguration("use_sim_time")}],
         remappings=[
             ("/bumperbot_controller/cmd_vel_stamped", "/bumperbot_controller/cmd_vel")
         ]
