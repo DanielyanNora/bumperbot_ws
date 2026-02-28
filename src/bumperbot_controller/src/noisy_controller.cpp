@@ -36,11 +36,13 @@ void NoisyController::init()
     odom_pub_ = create_publisher<nav_msgs::msg::Odometry>("/bumperbot_controller/odom_noisy", 10);
 
     odom_msg_.header.frame_id = "odom";
-    odom_msg_.child_frame_id = "base_footprint_ekf";
+    odom_msg_.child_frame_id = "base_footprint_noisy";
     odom_msg_.pose.pose.orientation.x = 0.0;
     odom_msg_.pose.pose.orientation.y = 0.0;
     odom_msg_.pose.pose.orientation.z = 0.0;
     odom_msg_.pose.pose.orientation.w = 1.0;
+    odom_msg_.pose.covariance.fill(0.0);
+    odom_msg_.twist.covariance.fill(0.0);
 
     transform_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
     transform_stamped_.header.frame_id = "odom";
@@ -55,9 +57,9 @@ void NoisyController::jointCallback(const sensor_msgs::msg::JointState & msg)
     std::normal_distribution<double> left_encoder_noise(0.0, 0.005);
     std::normal_distribution<double> right_encoder_noise(0.0, 0.005);
     double wheel_encoder_left = msg.position.at(1) + left_encoder_noise(noise_generator);
-    double wheel_ecoder_right = msg.position.at(0) + right_encoder_noise(noise_generator);
+    double wheel_encoder_right = msg.position.at(0) + right_encoder_noise(noise_generator);
     double dp_left = wheel_encoder_left - left_wheel_prev_pos_;
-    double dp_right = wheel_ecoder_right - right_wheel_prev_pos_;
+    double dp_right = wheel_encoder_right - right_wheel_prev_pos_;
 
     rclcpp::Time msg_time = msg.header.stamp;
     rclcpp::Duration dt = msg_time - prev_time_;
@@ -65,6 +67,8 @@ void NoisyController::jointCallback(const sensor_msgs::msg::JointState & msg)
     left_wheel_prev_pos_ = msg.position.at(1);
     right_wheel_prev_pos_ = msg.position.at(0);
     prev_time_ = msg_time;
+
+    if (dt.seconds() < 1e-9) return;
 
     double fi_left = dp_left / dt.seconds();
     double fi_right = dp_right / dt.seconds();
