@@ -1,0 +1,48 @@
+services:
+
+  # ------------------------------------------------------------------
+  # robot — lightweight image for real hardware (amd64 or arm64)
+  # ------------------------------------------------------------------
+  robot:
+    build:
+      context: .
+      target: robot
+    image: bumperbot:robot
+    # Host network is required for ROS2 DDS multicast discovery so that
+    # nodes inside the container can communicate with nodes on the host
+    # or on other machines on the same LAN.
+    network_mode: host
+    # Mount the full /dev tree so the container can access serial ports,
+    # USB sensors, motor controllers, etc.
+    volumes:
+      - /dev:/dev
+    # Allow access to hardware devices (cameras, IMUs, …)
+    privileged: true
+    stdin_open: true
+    tty: true
+    command: bash
+
+  # ------------------------------------------------------------------
+  # simulation — full Gazebo Fortress stack (amd64 only)
+  # ------------------------------------------------------------------
+  simulation:
+    build:
+      context: .
+      target: simulation
+    image: bumperbot:simulation
+    network_mode: host
+    environment:
+      # Pass the host DISPLAY through so Gazebo GUI is rendered on the
+      # host screen via X11 forwarding.
+      - DISPLAY=${DISPLAY:-:0}
+    volumes:
+      # X11 socket for GUI forwarding
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      # Optional: share the host's X authority file
+      - ${XAUTHORITY:-$HOME/.Xauthority}:/root/.Xauthority:ro
+    # Gazebo needs /dev/dri for hardware-accelerated rendering when available
+    devices:
+      - /dev/dri:/dev/dri
+    stdin_open: true
+    tty: true
+    command: bash
