@@ -27,7 +27,7 @@ class SimpleParameter : public rclcpp::Node
             
             for(const auto& param : parameters)
             {
-                if (param.get_name() == "simple_int _param" && param.get_type() == rclcpp::ParameterType::PARAMETER_INTEGER)
+                if (param.get_name() == "simple_int_param" && param.get_type() == rclcpp::ParameterType::PARAMETER_INTEGER)
                 {
                     RCLCPP_INFO_STREAM(get_logger(), "Param simple_int_param changed! New value is: " << param.as_int());
                     result.successful = true;
