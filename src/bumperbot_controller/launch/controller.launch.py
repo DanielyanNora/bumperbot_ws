@@ -7,6 +7,10 @@ from launch.conditions import IfCondition, UnlessCondition
 from ament_index_python.packages import get_package_share_directory
 
 def noisy_controller(context, *args, **kwargs):
+    use_noisy_controller = LaunchConfiguration("use_noisy_controller").perform(context).lower() == "true"
+    if not use_noisy_controller:
+        return []
+
     wheel_radius = float(LaunchConfiguration("wheel_radius").perform(context))
     wheel_separation = float(LaunchConfiguration("wheel_separation").perform(context))
     wheel_radius_error = float(LaunchConfiguration("wheel_radius_error").perform(context))
@@ -23,9 +27,7 @@ def noisy_controller(context, *args, **kwargs):
         ]
     )
 
-    return[
-        noisy_controller_cpp
-    ]
+    return [noisy_controller_cpp]
 
 def generate_launch_description():
 
@@ -62,6 +64,11 @@ def generate_launch_description():
     wheel_separation_error_arg = DeclareLaunchArgument(
         "wheel_separation_error",
         default_value="0.02"
+    )
+
+    use_noisy_controller_arg = DeclareLaunchArgument(
+        "use_noisy_controller",
+        default_value="false"
     )
 
     use_python = LaunchConfiguration("use_python")
@@ -158,6 +165,7 @@ def generate_launch_description():
             use_simple_controller_arg,
             wheel_radius_error_arg,
             wheel_separation_error_arg,
+            use_noisy_controller_arg,
             use_sim_time_arg,
             twist_mux_launch,
             joint_state_broadcaster_spawner,
