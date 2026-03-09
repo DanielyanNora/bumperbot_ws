@@ -2,10 +2,12 @@
 #include <geometry_msgs/msg/transform_stamped.hpp>
 #include <tf2_geometry_msgs/tf2_geometry_msgs.hpp>
 
+#include <algorithm>
+
 namespace bumperbot_motion
 {
     PDMotionPlanner::PDMotionPlanner() : Node("pd_motion_node"),
-        kp_{2.0}, kd_{0.1}, step_size_{0.2}, max_linesr_velocity_{0.3}, max_angular_velocity_{1.0},
+        kp_{2.0}, kd_{0.1}, step_size_{0.2}, max_linear_velocity_{0.3}, max_angular_velocity_{1.0},
         prev_linear_error_{0.0}, prev_angular_error_{0.0}
     {
 
@@ -16,13 +18,13 @@ namespace bumperbot_motion
         declare_parameter<double>("kp", kp_);
         declare_parameter<double>("kd", kd_);
         declare_parameter<double>("step_size", step_size_);
-        declare_parameter<double>("max_linear_velocity", max_linesr_velocity_);
+        declare_parameter<double>("max_linear_velocity", max_linear_velocity_);
         declare_parameter<double>("max_angular_velocity", max_angular_velocity_);
 
         kp_ = get_parameter("kp").as_double();
         kd_ = get_parameter("kd").as_double();
         step_size_ = get_parameter("step_size").as_double();
-        max_linesr_velocity_ = get_parameter("max_linear_velocity").as_double();
+        max_linear_velocity_ = get_parameter("max_linear_velocity").as_double();
         max_angular_velocity_ = get_parameter("max_angular_velocity").as_double();
 
         path_sub_ = create_subscription<nav_msgs::msg::Path>(
@@ -70,7 +72,45 @@ namespace bumperbot_motion
             return;
         }
 
-        
+        geometry_msgs::msg::PoseStamped robot_pose_stamped;
+        robot_pose_stamped.header.frame_id = robot_pose.header.frame_id;
+        robot_pose_stamped.pose.position.x = robot_pose.transform.translation.x;
+        robot_pose_stamped.pose.position.y = robot_pose.transform.translation.y;
+        robot_pose_stamped.pose.orientation = robot_pose.transform.rotation;
+
+        auto next_pose = getNextPose(robot_pose_stamped);
+        double dx = next_pose.pose.position.x - robot_pose_stamped.pose.position.x;
+        double dy = next_pose.pose.position.y - robot_pose_stamped.pose.position.y;
+        double distance = std::sqrt(dx * dx + dy * dy);
+
+        if(distance <= 0.1)
+        {
+            RCLCPP_INFO(get_logger(), "Goal reached!");
+            global_plan_.poses.clear();
+            return;
+        }
+
+        next_pose_pub_->publish(next_pose);
+        tf2::Transform robot_tf, next_pose_tf, next_pose_robot_tf;
+        tf2::fromMsg(robot_pose_stamped.pose, robot_tf);
+        tf2::fromMsg(next_pose.pose, next_pose_tf); 
+
+        next_pose_robot_tf = robot_tf.inverse() * next_pose_tf;
+        double linear_error = next_pose_robot_tf.getOrigin().getX();
+        double angular_error = next_pose_robot_tf.getOrigin().getY();
+
+        double dt = (get_clock()->now() - last_cycle_time_).seconds();
+        double linear_error_derivative = (linear_error - prev_linear_error_) / dt;
+        double angular_error_derivative = (angular_error - prev_angular_error_) / dt;
+
+        geometry_msgs::msg::Twist cmd_vel;
+        cmd_vel.linear.x = std::clamp(kp_ * linear_error + kd_ * linear_error_derivative, -max_linear_velocity_, max_linear_velocity_);
+        cmd_vel.angular.z = std::clamp(kp_ * angular_error + kd_ * angular_error_derivative, -max_angular_velocity_, max_angular_velocity_);
+        cmd_pub_->publish(cmd_vel);
+
+        last_cycle_time_ = get_clock()->now();
+        prev_linear_error_ = linear_error;
+        prev_angular_error_ = angular_error;
 
     }
 
@@ -94,6 +134,24 @@ namespace bumperbot_motion
         global_plan_.header.frame_id = frame;
         return true;
     }
+
+    geometry_msgs::msg::PoseStamped PDMotionPlanner::getNextPose(const geometry_msgs::msg::PoseStamped & robot_pose)
+    {
+        auto next_pose = global_plan_.poses.back();
+        for(auto pose_it = global_plan_.poses.rbegin(); pose_it != global_plan_.poses.rend(); ++pose_it)
+        {
+            double dx = pose_it->pose.position.x - robot_pose.pose.position.x;
+            double dy = pose_it->pose.position.y - robot_pose.pose.position.y;
+            double distance = std::sqrt(dx * dx + dy * dy);
+            if(distance > step_size_)
+                next_pose = *pose_it;
+            else{
+                break;
+            }
+        }
+        return next_pose;
+    }
+
 }
 
 int main(int argc, char *argv[])

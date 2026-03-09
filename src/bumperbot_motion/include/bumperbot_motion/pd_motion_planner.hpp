@@ -28,7 +28,7 @@ namespace bumperbot_motion
             double kp_;
             double kd_;
             double step_size_;
-            double max_linesr_velocity_;
+            double max_linear_velocity_;
             double max_angular_velocity_;
 
             nav_msgs::msg::Path global_plan_;
