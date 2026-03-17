@@ -2,7 +2,15 @@ planner_server:
   ros__parameters:
     expected_planner_frequency: 1.0
     use_sim_time: true
-    planner_plugins: ["GridBased"]
+    planner_plugins: ["GridBased", "GridBasedFast"]
+
+    # Dijkstra Planner parameters
+    GridBased:
+      plugin: "bumperbot_planning::DijkstraPlanner"
+
+    # A* Planner parameters
+    GridBasedFast:
+      plugin: "bumperbot_planning::AStarPlanner"
 
 global_costmap:
   global_costmap:
@@ -30,6 +38,9 @@ global_costmap:
           raytrace_min_range: 0.0
           obstacle_max_range: 2.5
           obstacle_min_range: 0.0
+          qos_overrides:
+            /scan:
+              reliability: best_effort
       static_layer:
         plugin: "nav2_costmap_2d::StaticLayer"
         map_topic: /map
@@ -39,3 +50,7 @@ global_costmap:
         cost_scaling_factor: 3.0
         inflation_radius: 0.55
       always_send_full_costmap: True
+      width: 50
+      height: 50
+      origin_x: -25.0
+      origin_y: -25.0
